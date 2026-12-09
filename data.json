@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 23:22",
+ "generated": "2026-12-10 00:22",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -801,11 +801,16 @@
   }
  ],
  "site": {
-  "version": "2.2.0",
-  "liveVersion": "2.2.0",
+  "version": "2.2.1",
+  "liveVersion": "2.2.1",
   "experiments": 90,
   "languages": 8,
   "commits": [
+   {
+    "hash": "10bcf7f5",
+    "date": "2026-12-09T23:53:21+09:00",
+    "msg": "새 실험 8개: 스티커 모으기·엘리베이터·동전 천재·비행기 탑승·단체 사진·좀비·가위바위보 세상·복권 명당 (맨 위 체험 화면, 10개 언어), 체험 화면 맨 위 고정·설정 버튼 숨김, ver. 2.2.1"
+   },
    {
     "hash": "7738a38b",
     "date": "2026-12-09T19:47:48+09:00",
@@ -860,14 +865,9 @@
     "hash": "bc6dcbee",
     "date": "2026-12-09T12:42:14+09:00",
     "msg": "대시보드 매시간 작업: 멈춘 리베이스 풀기·깨진 숫자 파일 되돌리기"
-   },
-   {
-    "hash": "1860a55a",
-    "date": "2026-12-09T12:36:44+09:00",
-    "msg": "notes: 아침 보고 복구 기록"
    }
   ],
-  "commitCount": 393
+  "commitCount": 394
  },
  "eleven": {
   "used": 862,
