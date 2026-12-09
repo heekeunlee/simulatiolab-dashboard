@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 11:19",
+ "generated": "2026-12-09 12:19",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -776,7 +776,7 @@
    "id": "rka9lnm6xg0",
    "title": "Put Out Every Small Fire. What Happens Next? #shorts",
    "published": "2026-11-04T00:00:31+00:00",
-   "views": 1134,
+   "views": 1133,
    "likes": 19
   }
  ],
@@ -786,6 +786,16 @@
   "experiments": 81,
   "languages": 8,
   "commits": [
+   {
+    "hash": "a8271de1",
+    "date": "2026-12-09T11:39:50+09:00",
+    "msg": "notes: 사이트 현황 12/9 점검 기록"
+   },
+   {
+    "hash": "48d4373c",
+    "date": "2026-12-09T11:37:18+09:00",
+    "msg": "규칙·결정사항을 AGENTS.md로 모으고 CLAUDE.md가 불러오게, 작업별 진행 기록 notes/ 신설"
+   },
    {
     "hash": "3f7b7a9d",
     "date": "2026-11-19T11:10:07+09:00",
@@ -835,19 +845,9 @@
     "hash": "5ae2e0f0",
     "date": "2026-11-18T13:27:03+09:00",
     "msg": "쇼츠 11 칭찬과 꾸중 한국어판(네이버 클립용) 기록"
-   },
-   {
-    "hash": "796da6e5",
-    "date": "2026-11-18T11:10:02+09:00",
-    "msg": "쇼츠 21 한국어판 2판: 첫·끝 문장 '초록불' 표현으로"
-   },
-   {
-    "hash": "8220705b",
-    "date": "2026-11-18T10:27:52+09:00",
-    "msg": "쇼츠 21 녹색 물결 한국어판(네이버 클립 시험판): 무료 음성 edge-tts·화면 문구 한국어화 기록"
    }
   ],
-  "commitCount": 378
+  "commitCount": 380
  },
  "eleven": {
   "used": 0,
