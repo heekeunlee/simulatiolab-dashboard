@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 18:21",
+ "generated": "2026-12-09 19:21",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -682,8 +682,8 @@
    "exp": null,
    "title": "Secret Santa Fails 63% of the Time. Here's Why. #shorts",
    "rendered": true,
-   "renderedAt": "12-09 18:16",
-   "sizeMB": 166.9,
+   "renderedAt": "12-09 19:10",
+   "sizeMB": 167.6,
    "thumbs": [],
    "srt": true,
    "langs": [
@@ -801,11 +801,31 @@
   }
  ],
  "site": {
-  "version": "2.1.7",
-  "liveVersion": "2.1.7",
+  "version": "2.1.8",
+  "liveVersion": "2.1.8",
   "experiments": 82,
   "languages": 8,
   "commits": [
+   {
+    "hash": "01d10c95",
+    "date": "2026-12-09T18:54:17+09:00",
+    "msg": "notes: 마니또 뽑기 시안 2안, Blender MCP 설정"
+   },
+   {
+    "hash": "10710f35",
+    "date": "2026-12-09T18:43:04+09:00",
+    "msg": "notes: 시크릿 산타 개편 결정사항"
+   },
+   {
+    "hash": "9fcc75c7",
+    "date": "2026-12-09T18:32:44+09:00",
+    "msg": "notes: 쇼츠 28 시크릿 산타 완성 기록"
+   },
+   {
+    "hash": "53f71acb",
+    "date": "2026-12-09T18:30:10+09:00",
+    "msg": "새 실험: 시크릿 산타(secretsanta) 8개 언어 + 쇼츠 28 대본·자막·섬네일, ver. 2.1.8"
+   },
    {
     "hash": "885b6b4a",
     "date": "2026-12-09T14:07:13+09:00",
@@ -845,29 +865,9 @@
     "hash": "a8271de1",
     "date": "2026-12-09T11:39:50+09:00",
     "msg": "notes: 사이트 현황 12/9 점검 기록"
-   },
-   {
-    "hash": "48d4373c",
-    "date": "2026-12-09T11:37:18+09:00",
-    "msg": "규칙·결정사항을 AGENTS.md로 모으고 CLAUDE.md가 불러오게, 작업별 진행 기록 notes/ 신설"
-   },
-   {
-    "hash": "3f7b7a9d",
-    "date": "2026-11-19T11:10:07+09:00",
-    "msg": "녹색 물결 선희판 79퍼센트로 · 릴스 3편 선희판 예약"
-   },
-   {
-    "hash": "22a913d3",
-    "date": "2026-11-19T11:01:26+09:00",
-    "msg": "쇼츠 11·21 한국어판 선희 목소리 기록"
-   },
-   {
-    "hash": "779fee9e",
-    "date": "2026-11-19T10:44:48+09:00",
-    "msg": "할 일: 릴스 3편 예약 완료 · 스토리 링크 스티커 3개"
    }
   ],
-  "commitCount": 387
+  "commitCount": 391
  },
  "eleven": {
   "used": 862,
