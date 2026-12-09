@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 17:21",
+ "generated": "2026-12-09 18:21",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -671,6 +671,26 @@
    ],
    "youtube": "CkFnlk4zI80",
    "linked": false
+  },
+  {
+   "num": 28,
+   "base": "28-secretsanta",
+   "name": "시크릿 산타: 누군가 자기 이름을 뽑을 확률 63%",
+   "series": "사람·심리",
+   "voice": "Alice",
+   "length": 36.6,
+   "exp": null,
+   "title": "Secret Santa Fails 63% of the Time. Here's Why. #shorts",
+   "rendered": true,
+   "renderedAt": "12-09 18:16",
+   "sizeMB": 166.9,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
   }
  ],
  "youtube": [
@@ -783,7 +803,7 @@
  "site": {
   "version": "2.1.7",
   "liveVersion": "2.1.7",
-  "experiments": 81,
+  "experiments": 82,
   "languages": 8,
   "commits": [
    {
@@ -850,7 +870,7 @@
   "commitCount": 387
  },
  "eleven": {
-  "used": 0,
+  "used": 862,
   "limit": 30404,
   "tier": "starter",
   "reset": "2026-12-25"
