@@ -1,6 +1,6 @@
 name: youtube stats
 on:
-  schedule: [{cron: '17 * * * *'}]
+  # 2026-12-09: 맥미니(hourly.sh)가 매시간 같은 파일을 써서 충돌이 나므로 자동 실행은 끔. 필요하면 손으로 실행
   workflow_dispatch:
 permissions:
   contents: write
