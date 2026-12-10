@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 09:18",
+ "generated": "2026-12-10 09:23",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -698,7 +698,7 @@
    "id": "Q1zwJhFiuR4",
    "title": "The Most Talented Person Went Broke. Why? #shorts",
    "published": "2026-12-10T00:00:33+00:00",
-   "views": 19,
+   "views": 24,
    "likes": 0
   },
   {
@@ -807,6 +807,11 @@
   "languages": 8,
   "commits": [
    {
+    "hash": "4f29a182",
+    "date": "2026-12-10T09:18:27+09:00",
+    "msg": "대시보드: 날짜별 게시 현황(유튜브 쇼츠·릴스·네이버 클립) 칸 추가"
+   },
+   {
     "hash": "74a92adb",
     "date": "2026-12-10T09:13:23+09:00",
     "msg": "notes: 재능 vs 운 리마스터 교체 완료, 옛 영상 일부 공개"
@@ -860,14 +865,9 @@
     "hash": "53f71acb",
     "date": "2026-12-09T18:30:10+09:00",
     "msg": "새 실험: 시크릿 산타(secretsanta) 8개 언어 + 쇼츠 28 대본·자막·섬네일, ver. 2.1.8"
-   },
-   {
-    "hash": "885b6b4a",
-    "date": "2026-12-09T14:07:13+09:00",
-    "msg": "notes: 성장 전략 1단계(조회 1만) 초안"
    }
   ],
-  "commitCount": 398
+  "commitCount": 399
  },
  "eleven": {
   "used": 862,
