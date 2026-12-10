@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 10:04",
+ "generated": "2026-12-10 10:24",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -698,8 +698,8 @@
    "id": "Q1zwJhFiuR4",
    "title": "The Most Talented Person Went Broke. Why? #shorts",
    "published": "2026-12-10T00:00:33+00:00",
-   "views": 101,
-   "likes": 1
+   "views": 163,
+   "likes": 2
   },
   {
    "id": "CkFnlk4zI80",
@@ -807,6 +807,11 @@
   "languages": 8,
   "commits": [
    {
+    "hash": "11c3373f",
+    "date": "2026-12-10T10:04:28+09:00",
+    "msg": "릴스 7편 매일 20:00 예약(12/10~16), 게시 리듬 결정, 대시보드 게시 현황 갱신"
+   },
+   {
     "hash": "4f29a182",
     "date": "2026-12-10T09:18:27+09:00",
     "msg": "대시보드: 날짜별 게시 현황(유튜브 쇼츠·릴스·네이버 클립) 칸 추가"
@@ -860,14 +865,9 @@
     "hash": "9fcc75c7",
     "date": "2026-12-09T18:32:44+09:00",
     "msg": "notes: 쇼츠 28 시크릿 산타 완성 기록"
-   },
-   {
-    "hash": "53f71acb",
-    "date": "2026-12-09T18:30:10+09:00",
-    "msg": "새 실험: 시크릿 산타(secretsanta) 8개 언어 + 쇼츠 28 대본·자막·섬네일, ver. 2.1.8"
    }
   ],
-  "commitCount": 399
+  "commitCount": 400
  },
  "eleven": {
   "used": 862,
