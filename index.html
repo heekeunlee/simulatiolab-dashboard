@@ -366,7 +366,7 @@ function posting(st) {
   $('post').innerHTML = P.rows.map(r => `<tr${r.past ? ' class="muted"' : ''}><td class="date"><b>${esc(r.date)}</b>${r.dow ? ` (${esc(r.dow)})` : ''}${r.note ? `<div class="sub">${esc(r.note)}</div>` : ''}</td>${r.past && !r.yt && !r.ig && !r.nc ? '<td colspan="3" class="muted small">게시 없음</td>' : cell(r.yt) + cell(r.ig) + cell(r.nc)}</tr>`).join('');
   $('postAt').textContent = `(${P.at} 기준)`;
   $('postNote').textContent = P.note;
-  $('postReady').innerHTML = `<b>올릴 준비가 된 한국어판 ${P.ready.length}편</b>: ${P.ready.map(esc).join(' · ')}`;
+  $('postReady').innerHTML = `<b>한국어판 ${P.ready.length}편</b>: ${P.ready.map(esc).join(' · ')}`;
 }
 function targets(st, S) {
   const pc = x => /데이터/.test(x) && !/가설/.test(x) ? 'p-live' : /데이터/.test(x) ? 'p-ready' : 'p-todo';
