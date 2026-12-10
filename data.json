@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 08:23",
+ "generated": "2026-12-10 09:12",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -402,8 +402,8 @@
     "ko",
     "pt"
    ],
-   "youtube": "rka9lnm6xg0",
-   "linked": true,
+   "youtube": null,
+   "linked": false,
    "thumb": "thumbs/16-wildfire.jpg"
   },
   {
@@ -695,6 +695,13 @@
  ],
  "youtube": [
   {
+   "id": "Q1zwJhFiuR4",
+   "title": "The Most Talented Person Went Broke. Why? #shorts",
+   "published": "2026-12-10T00:00:33+00:00",
+   "views": 11,
+   "likes": 0
+  },
+  {
    "id": "CkFnlk4zI80",
    "title": "One Bus Runs 2 Seconds Late. 6 Hours Later, This. #shorts",
    "published": "2026-11-18T00:00:00+00:00",
@@ -791,21 +798,24 @@
    "published": "2026-11-05T00:00:15+00:00",
    "views": 971,
    "likes": 15
-  },
-  {
-   "id": "rka9lnm6xg0",
-   "title": "Put Out Every Small Fire. What Happens Next? #shorts",
-   "published": "2026-11-04T00:00:31+00:00",
-   "views": 1134,
-   "likes": 19
   }
  ],
  "site": {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "liveVersion": "2.2.1",
   "experiments": 90,
   "languages": 8,
   "commits": [
+   {
+    "hash": "7e765a1c",
+    "date": "2026-12-10T09:12:18+09:00",
+    "msg": "재능 vs 운 영상을 3D 리마스터(Q1zwJhFiuR4)로 교체, ver. 2.2.2"
+   },
+   {
+    "hash": "6cb98d3c",
+    "date": "2026-12-10T09:06:52+09:00",
+    "msg": "notes: 재능 vs 운 리마스터 공개·고정 댓글"
+   },
    {
     "hash": "1dc3b312",
     "date": "2026-12-10T08:15:53+09:00",
@@ -855,19 +865,9 @@
     "hash": "918ee19b",
     "date": "2026-12-09T13:33:48+09:00",
     "msg": "notes: 재능vs운 리마스터 12/10 09:00 예약, 자동 업로드 방법 기록"
-   },
-   {
-    "hash": "4c54578c",
-    "date": "2026-12-09T12:54:43+09:00",
-    "msg": "notes: 12/1 이후 게시 없음, 재능vs운 리마스터 예약 준비"
-   },
-   {
-    "hash": "57c3aacb",
-    "date": "2026-12-09T12:42:27+09:00",
-    "msg": "notes: 유튜브 수집 복구 기록"
    }
   ],
-  "commitCount": 395
+  "commitCount": 397
  },
  "eleven": {
   "used": 862,
