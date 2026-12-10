@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 10:24",
+ "generated": "2026-12-10 11:24",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -698,8 +698,8 @@
    "id": "Q1zwJhFiuR4",
    "title": "The Most Talented Person Went Broke. Why? #shorts",
    "published": "2026-12-10T00:00:33+00:00",
-   "views": 163,
-   "likes": 2
+   "views": 190,
+   "likes": 1
   },
   {
    "id": "CkFnlk4zI80",
@@ -801,11 +801,16 @@
   }
  ],
  "site": {
-  "version": "2.2.2",
-  "liveVersion": "2.2.2",
+  "version": "2.2.3",
+  "liveVersion": "2.2.3",
   "experiments": 90,
   "languages": 8,
   "commits": [
+   {
+    "hash": "2a9c2e50",
+    "date": "2026-12-10T10:24:28+09:00",
+    "msg": "시크릿 산타: 3D 불러오기 진행률 표시, 20초 넘으면 3D 없이 바로 뽑기, 불러오는 글자 위치 조정, ver. 2.2.3"
+   },
    {
     "hash": "11c3373f",
     "date": "2026-12-10T10:04:28+09:00",
@@ -860,14 +865,9 @@
     "hash": "10710f35",
     "date": "2026-12-09T18:43:04+09:00",
     "msg": "notes: 시크릿 산타 개편 결정사항"
-   },
-   {
-    "hash": "9fcc75c7",
-    "date": "2026-12-09T18:32:44+09:00",
-    "msg": "notes: 쇼츠 28 시크릿 산타 완성 기록"
    }
   ],
-  "commitCount": 400
+  "commitCount": 401
  },
  "eleven": {
   "used": 862,
