@@ -59,6 +59,8 @@ td.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .share{display:inline-block;width:70px;height:6px;background:var(--line);border-radius:99px;overflow:hidden;vertical-align:middle;margin-left:6px}.share i{display:block;height:100%;background:var(--bar)}
 .up{color:var(--ok);font-weight:600}
 td.date{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:13px}
+td.date .sub{white-space:normal;max-width:240px}
+#post td{vertical-align:top}
 .chartTitle{font-size:14px;font-weight:600;margin:4px 0 6px}
 .lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);margin-top:6px}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .tip{position:absolute;z-index:5;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12px;box-shadow:0 6px 20px rgba(0,0,0,.12);pointer-events:none;min-width:150px;max-width:230px}
@@ -114,6 +116,7 @@ td.date{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:13px}
 <section class="card" id="report"></section>
 <div class="sec">채널 성과</div>
 <section class="kpis" id="kpis"></section>
+<section class="card" id="postcard"><h2>날짜별 게시 현황 <span class="muted small" id="postAt"></span></h2><div class="tw"><table><thead><tr><th>날짜</th><th>유튜브 쇼츠 (영어)</th><th>인스타 릴스 (한국어)</th><th>네이버 클립 (한국어)</th></tr></thead><tbody id="post"></tbody></table></div><div class="legend" id="postNote"></div><div class="small" id="postReady" style="margin-top:8px"></div></section>
 <section class="card"><h2>날짜별 조회수</h2><div id="trend" style="position:relative"></div></section>
 <section class="card"><h2>영상별 일일 조회 온도 <span class="muted small">(진할수록 뜨거운 날)</span></h2><div class="muted small" style="margin:-6px 0 10px">칸 = 그날 늘어난 조회수 · 진할수록 많음 · 테두리 = 게시한 날 · 빗금 = 기록 전</div><div class="tw" id="hmwrap" style="position:relative"></div><div class="scale" id="hmscale"></div></section>
 <section class="card">
@@ -354,6 +357,17 @@ function persona(st, yt, ch, views) {
     ${r.targets.map(t => { const c = cur[t.m], pct = c == null ? 0 : Math.min(100, c / t.goal * 100); return `<div class="goal ${pct >= 100 ? 'done' : ''}"><div class="gt"><span>${esc(t.label)}</span><span><b>${c == null ? '–' : fmt(c)}</b> / ${fmt(t.goal)}${t.unit}</span></div><div class="tk"><i style="width:${pct.toFixed(0)}%"></i></div></div>`; }).join('')}
     <ul class="acts">${r.actions.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>`).join('')}</div>`;
 }
+function posting(st) {
+  const P = st.posting; if (!P) { $('postcard').hidden = true; return; }
+  const lab = { live: ['게시됨', 'p-live'], ready: ['예약됨', 'p-ready'], todo: ['제안·미정', 'p-todo'] };
+  const cell = x => { if (!x) return '<td class="muted small">—</td>'; const [t, c] = lab[x.s] || ['', ''];
+    const nm = x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a>` : esc(x.t);
+    return `<td><span class="pill ${c}">${t}</span> <span class="nm">${nm}</span>${x.sub ? `<div class="sub">${esc(x.sub)}</div>` : ''}</td>`; };
+  $('post').innerHTML = P.rows.map(r => `<tr${r.past ? ' class="muted"' : ''}><td class="date"><b>${esc(r.date)}</b>${r.dow ? ` (${esc(r.dow)})` : ''}${r.note ? `<div class="sub">${esc(r.note)}</div>` : ''}</td>${r.past && !r.yt && !r.ig && !r.nc ? '<td colspan="3" class="muted small">게시 없음</td>' : cell(r.yt) + cell(r.ig) + cell(r.nc)}</tr>`).join('');
+  $('postAt').textContent = `(${P.at} 기준)`;
+  $('postNote').textContent = P.note;
+  $('postReady').innerHTML = `<b>올릴 준비가 된 한국어판 ${P.ready.length}편</b>: ${P.ready.map(esc).join(' · ')}`;
+}
 function targets(st, S) {
   const pc = x => /데이터/.test(x) && !/가설/.test(x) ? 'p-live' : /데이터/.test(x) ? 'p-ready' : 'p-todo';
 
@@ -418,7 +432,7 @@ function render(d, yt, ytAt, ch, H, span, st) {
       <ol class="rp-pts">${RP.points.map(([a, b]) => `<li><b>${esc(a)}</b>${esc(b)}</li>`).join('')}</ol>
       ${RP.notes && RP.notes.length ? `<ul class="rp-notes">${RP.notes.map((n) => `<li>⚠️ ${esc(n)}</li>`).join('')}</ul>` : ''}`; }
   else $('report').hidden = true;
-  targets(st, S);
+  targets(st, S); posting(st);
   const tagc = {'확실': 'p-live', '권장': 'p-ready', '실험': 'p-todo'};
   if ($('strat')) $('strat').innerHTML = (st.strategy || []).map(x => `<li><span class="pill ${tagc[x.tag] || ''}">${esc(x.tag)}</span> <b>${esc(x.title)}</b><div class="small">${esc(x.text)}</div></li>`).join('');
   $('learned').innerHTML = (st.learned || []).slice().reverse().map(x => `<li><div class="sub">${esc(x.date)}</div>${esc(x.text)}<div class="act">→ ${esc(x.action)}</div></li>`).join('');

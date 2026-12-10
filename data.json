@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 09:12",
+ "generated": "2026-12-10 09:18",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -698,7 +698,7 @@
    "id": "Q1zwJhFiuR4",
    "title": "The Most Talented Person Went Broke. Why? #shorts",
    "published": "2026-12-10T00:00:33+00:00",
-   "views": 11,
+   "views": 19,
    "likes": 0
   },
   {
@@ -802,10 +802,15 @@
  ],
  "site": {
   "version": "2.2.2",
-  "liveVersion": "2.2.1",
+  "liveVersion": "2.2.2",
   "experiments": 90,
   "languages": 8,
   "commits": [
+   {
+    "hash": "74a92adb",
+    "date": "2026-12-10T09:13:23+09:00",
+    "msg": "notes: 재능 vs 운 리마스터 교체 완료, 옛 영상 일부 공개"
+   },
    {
     "hash": "7e765a1c",
     "date": "2026-12-10T09:12:18+09:00",
@@ -860,14 +865,9 @@
     "hash": "885b6b4a",
     "date": "2026-12-09T14:07:13+09:00",
     "msg": "notes: 성장 전략 1단계(조회 1만) 초안"
-   },
-   {
-    "hash": "918ee19b",
-    "date": "2026-12-09T13:33:48+09:00",
-    "msg": "notes: 재능vs운 리마스터 12/10 09:00 예약, 자동 업로드 방법 기록"
    }
   ],
-  "commitCount": 397
+  "commitCount": 398
  },
  "eleven": {
   "used": 862,
