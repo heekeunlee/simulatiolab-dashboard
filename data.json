@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 21:48",
+ "generated": "2026-12-20 22:48",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1121,7 +1121,7 @@
    "id": "Q1zwJhFiuR4",
    "title": "The Most Talented Person Went Broke. Why? #shorts",
    "published": "2026-12-10T00:00:33+00:00",
-   "views": 200,
+   "views": 202,
    "likes": 2
   },
   {
@@ -1135,7 +1135,7 @@
    "id": "LawCvY_kLJg",
    "title": "Cutting in Line Saves Time. Why Doesn't Everyone Cut? #shorts",
    "published": "2026-11-17T00:00:38+00:00",
-   "views": 1396,
+   "views": 1397,
    "likes": 7
   },
   {
@@ -1156,7 +1156,7 @@
    "id": "2bmz7QRevwc",
    "title": "Praise Them, They Get Worse. Scold Them, They Improve?! #shorts",
    "published": "2026-11-14T00:00:15+00:00",
-   "views": 1492,
+   "views": 1493,
    "likes": 11
   },
   {
@@ -1191,7 +1191,7 @@
    "id": "w82lSLfWws4",
    "title": "Fast Car vs Slow Car Through 8 Timed Lights. Who Wins? #shorts",
    "published": "2026-11-10T00:00:14+00:00",
-   "views": 1818,
+   "views": 1819,
    "likes": 31
   },
   {
@@ -1222,6 +1222,11 @@
   "experiments": 90,
   "languages": 8,
   "commits": [
+   {
+    "hash": "b041bc67",
+    "date": "2026-12-20T22:36:07+09:00",
+    "msg": "쇼츠 유튜브 32~37 예약 기록, 채굴 프로그램 정지 기록"
+   },
    {
     "hash": "4d862466",
     "date": "2026-12-20T15:09:24+09:00",
@@ -1276,14 +1281,9 @@
     "hash": "2515c007",
     "date": "2026-12-20T09:27:53+09:00",
     "msg": "쇼츠 31 엘리베이터: 대본·섬네일, 유튜브·릴스 12/22 예약"
-   },
-   {
-    "hash": "4e0e9bfe",
-    "date": "2026-12-20T09:09:25+09:00",
-    "msg": "AGENTS: 새 쇼츠 15~20초·카메라 무빙·세부 묘사 기준"
    }
   ],
-  "commitCount": 416
+  "commitCount": 417
  },
  "eleven": {
   "used": 16493,
