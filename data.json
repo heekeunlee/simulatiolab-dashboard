@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 08:37",
+ "generated": "2026-12-20 09:37",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -691,6 +691,102 @@
    ],
    "youtube": "hmc6Z5Bey8E",
    "linked": false
+  },
+  {
+   "num": 29,
+   "base": "29-secretary2",
+   "name": "37% 법칙의 함정",
+   "series": "사람·심리",
+   "voice": "Alice",
+   "length": null,
+   "exp": null,
+   "title": "The 37% Rule Has a Trap #shorts",
+   "rendered": false,
+   "renderedAt": null,
+   "sizeMB": null,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 30,
+   "base": "30-groupphoto",
+   "name": "단체 사진: 아무도 눈 안 감은 한 장, 몇 번 찍어야 할까",
+   "series": "사람·심리",
+   "voice": "Alice",
+   "length": 18.3,
+   "exp": null,
+   "title": "20 People, 1 Group Photo. How Many Shots Until Nobody Blinks? #shorts",
+   "rendered": true,
+   "renderedAt": "12-20 09:32",
+   "sizeMB": 78.3,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 31,
+   "base": "31-elevator",
+   "name": "엘리베이터 역설: 내려가려는데 왜 꼭 올라가는 게 올까",
+   "series": "역사·통계",
+   "voice": "Daniel",
+   "length": 18.1,
+   "exp": null,
+   "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
+   "rendered": true,
+   "renderedAt": "12-20 09:19",
+   "sizeMB": 44.0,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 32,
+   "base": "32-boarding",
+   "name": "비행기 탑승: 뒷줄부터 태우면 오히려 느리다?",
+   "series": "교통",
+   "voice": "Brian",
+   "length": 19.5,
+   "exp": null,
+   "title": "Why Do Airlines Board Back to Front? #shorts",
+   "rendered": true,
+   "renderedAt": "12-20 09:26",
+   "sizeMB": 100.8,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 33,
+   "base": "33-luckyshop",
+   "name": "복권 '명당'은 진짜 운이 좋은 가게일까",
+   "series": "경제·사회",
+   "voice": "George",
+   "length": 19.3,
+   "exp": null,
+   "title": "This Shop Sold Almost 50 Jackpot Winners. Is It Lucky? #shorts",
+   "rendered": true,
+   "renderedAt": "12-20 09:35",
+   "sizeMB": 53.9,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
   }
  ],
  "youtube": [
@@ -807,6 +903,31 @@
   "languages": 8,
   "commits": [
    {
+    "hash": "2515c007",
+    "date": "2026-12-20T09:27:53+09:00",
+    "msg": "쇼츠 31 엘리베이터: 대본·섬네일, 유튜브·릴스 12/22 예약"
+   },
+   {
+    "hash": "4e0e9bfe",
+    "date": "2026-12-20T09:09:25+09:00",
+    "msg": "AGENTS: 새 쇼츠 15~20초·카메라 무빙·세부 묘사 기준"
+   },
+   {
+    "hash": "0e601862",
+    "date": "2026-12-20T09:08:08+09:00",
+    "msg": "todo: 새 쇼츠 9편 제작·매일 게시 일정"
+   },
+   {
+    "hash": "e0f06e10",
+    "date": "2026-12-20T09:03:05+09:00",
+    "msg": "notes: 인스타 릴스 10편 인사이트"
+   },
+   {
+    "hash": "d29d248e",
+    "date": "2026-12-20T08:58:02+09:00",
+    "msg": "notes: 12/20 쇼츠·릴스 현황 점검"
+   },
+   {
     "hash": "2a9c2e50",
     "date": "2026-12-10T10:24:28+09:00",
     "msg": "시크릿 산타: 3D 불러오기 진행률 표시, 20초 넘으면 3D 없이 바로 뽑기, 불러오는 글자 위치 조정, ver. 2.2.3"
@@ -840,37 +961,12 @@
     "hash": "1dc3b312",
     "date": "2026-12-10T08:15:53+09:00",
     "msg": "notes: 쇼츠 28 시크릿 산타 유튜브 예약(12/12 09:00, hmc6Z5Bey8E)"
-   },
-   {
-    "hash": "10bcf7f5",
-    "date": "2026-12-09T23:53:21+09:00",
-    "msg": "새 실험 8개: 스티커 모으기·엘리베이터·동전 천재·비행기 탑승·단체 사진·좀비·가위바위보 세상·복권 명당 (맨 위 체험 화면, 10개 언어), 체험 화면 맨 위 고정·설정 버튼 숨김, ver. 2.2.1"
-   },
-   {
-    "hash": "7738a38b",
-    "date": "2026-12-09T19:47:48+09:00",
-    "msg": "시크릿 산타: 비밀 링크 상자를 제목 아래에 표시, notes·todo 갱신, ver. 2.2.0"
-   },
-   {
-    "hash": "37a7ce6f",
-    "date": "2026-12-09T19:45:33+09:00",
-    "msg": "시크릿 산타 개편: 3D 마니또 뽑기(거실·미니 캐릭터), 각자 비밀 링크(서버·링크), 반전 두 개(e·공정성), 10개 언어, ver. 2.1.9"
-   },
-   {
-    "hash": "01d10c95",
-    "date": "2026-12-09T18:54:17+09:00",
-    "msg": "notes: 마니또 뽑기 시안 2안, Blender MCP 설정"
-   },
-   {
-    "hash": "10710f35",
-    "date": "2026-12-09T18:43:04+09:00",
-    "msg": "notes: 시크릿 산타 개편 결정사항"
    }
   ],
-  "commitCount": 401
+  "commitCount": 406
  },
  "eleven": {
-  "used": 1912,
+  "used": 6413,
   "limit": 30404,
   "tier": "starter",
   "reset": "2026-12-25"
