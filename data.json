@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 23:42",
+ "generated": "2026-12-21 23:55",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1114,7 +1114,7 @@
    "id": "7mcxnmr3794",
    "title": "The 37% Rule Has a Trap #shorts",
    "published": "2026-12-21T00:00:25+00:00",
-   "views": 123,
+   "views": 140,
    "likes": 1
   },
   {
@@ -1217,7 +1217,7 @@
   }
  ],
  "site": {
-  "version": "2.2.9",
+  "version": "2.3.0",
   "liveVersion": "2.2.9",
   "experiments": 90,
   "languages": 11,
