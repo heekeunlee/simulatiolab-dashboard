@@ -497,7 +497,7 @@ load().catch(e => { $('stamp').textContent = '데이터를 불러오지 못했�
   const NM = { ko: '한국어', en: '영어', es: '스페인어', fr: '프랑스어', ja: '일본어', ru: '러시아어', zh: '중국어', de: '독일어', vi: '베트남어', pt: '포르투갈어', id: '인도네시아어' };
   const arr = Object.entries(st.langs).sort((a, b) => b[1] - a[1]), tot = arr.reduce((s, x) => s + x[1], 0) || 1, mx = arr[0][1] || 1;
   document.getElementById('lgAt').textContent = `(${st.updated} 갱신 · 합계 ${tot.toLocaleString()})`;
-  document.getElementById('lgbars').innerHTML = arr.map(([k, v]) => `<div class="bar"><span class="lbl">${NM[k] || k}</span><span class="num small" style="text-align:right">${v.toLocaleString()} · ${(v / tot * 100).toFixed(0)}%</span><span class="trk"><i style="width:${(v / mx * 100).toFixed(0)}%"></i></span></div>`).join('');
+  document.getElementById('lgbars').innerHTML = arr.map(([k, v]) => `<div class="bar" style="grid-template-columns:minmax(0,1fr) 110px"><span class="lbl">${NM[k] || k}</span><span class="num small" style="text-align:right">${v.toLocaleString()} · ${(v / tot * 100).toFixed(0)}%</span><span class="trk"><i style="width:${(v / mx * 100).toFixed(0)}%"></i></span></div>`).join('');
 })();
 </script>
 </body>
