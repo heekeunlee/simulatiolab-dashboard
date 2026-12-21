@@ -1,14 +1,21 @@
 {
- "updated": "2026-12-21 08:49",
+ "updated": "2026-12-21 09:49",
  "channel": {
   "subscribers": 15
  },
  "videos": [
   {
+   "id": "7mcxnmr3794",
+   "title": "The 37% Rule Has a Trap #shorts",
+   "published": "2026-12-21T00:00:25+00:00",
+   "views": 10,
+   "likes": 0
+  },
+  {
    "id": "hmc6Z5Bey8E",
    "title": "Secret Santa Fails 63% of the Time. Here's Why. #shorts",
    "published": "2026-12-12T00:00:19+00:00",
-   "views": 7,
+   "views": 8,
    "likes": 0
   },
   {
@@ -57,14 +64,14 @@
    "id": "2eSAk2eJ-Qc",
    "title": "7 Seats. Only 3 People Sit. Why? #shorts",
    "published": "2026-11-13T00:00:19+00:00",
-   "views": 234,
+   "views": 235,
    "likes": 4
   },
   {
    "id": "SP-0D_L3QgE",
    "title": "4 Lines or 1 Shared Line: Which Is Faster? #shorts",
    "published": "2026-11-11T23:59:32+00:00",
-   "views": 54,
+   "views": 55,
    "likes": 2
   },
   {
@@ -85,7 +92,7 @@
    "id": "w82lSLfWws4",
    "title": "Fast Car vs Slow Car Through 8 Timed Lights. Who Wins? #shorts",
    "published": "2026-11-10T00:00:14+00:00",
-   "views": 1819,
+   "views": 1820,
    "likes": 31
   },
   {
@@ -101,13 +108,6 @@
    "published": "2026-11-07T00:00:29+00:00",
    "views": 1016,
    "likes": 11
-  },
-  {
-   "id": "j2kx61evKk4",
-   "title": "You're Choosing Too Early. Math Proves It. #shorts",
-   "published": "2026-11-06T00:00:21+00:00",
-   "views": 90,
-   "likes": 2
   }
  ]
 }

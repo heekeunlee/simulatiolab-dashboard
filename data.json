@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 08:49",
+ "generated": "2026-12-21 09:49",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -213,8 +213,8 @@
     "ko",
     "pt"
    ],
-   "youtube": "j2kx61evKk4",
-   "linked": true,
+   "youtube": null,
+   "linked": false,
    "thumb": "thumbs/09-secretary.jpg"
   },
   {
@@ -707,8 +707,8 @@
    "thumbs": [],
    "srt": false,
    "langs": [],
-   "youtube": null,
-   "linked": false
+   "youtube": "7mcxnmr3794",
+   "linked": true
   },
   {
    "num": 30,
@@ -1111,6 +1111,13 @@
  ],
  "youtube": [
   {
+   "id": "7mcxnmr3794",
+   "title": "The 37% Rule Has a Trap #shorts",
+   "published": "2026-12-21T00:00:25+00:00",
+   "views": 10,
+   "likes": 0
+  },
+  {
    "id": "hmc6Z5Bey8E",
    "title": "Secret Santa Fails 63% of the Time. Here's Why. #shorts",
    "published": "2026-12-12T00:00:19+00:00",
@@ -1207,21 +1214,19 @@
    "published": "2026-11-07T00:00:29+00:00",
    "views": 1016,
    "likes": 11
-  },
-  {
-   "id": "j2kx61evKk4",
-   "title": "You're Choosing Too Early. Math Proves It. #shorts",
-   "published": "2026-11-06T00:00:21+00:00",
-   "views": 90,
-   "likes": 2
   }
  ],
  "site": {
-  "version": "2.2.4",
-  "liveVersion": "2.2.4",
+  "version": "2.2.5",
+  "liveVersion": "2.2.5",
   "experiments": 90,
   "languages": 8,
   "commits": [
+   {
+    "hash": "eca3341d",
+    "date": "2026-12-21T09:08:24+09:00",
+    "msg": "쇼츠 29(37% 법칙의 함정) 고정 댓글·사이트 연결, ver. 2.2.5"
+   },
    {
     "hash": "88c6e6f2",
     "date": "2026-12-21T07:36:16+09:00",
@@ -1276,14 +1281,9 @@
     "hash": "6b4d5a5a",
     "date": "2026-12-20T14:55:56+09:00",
     "msg": "쇼츠 45 학원: 대본·섬네일·srt"
-   },
-   {
-    "hash": "c41b8edd",
-    "date": "2026-12-20T14:54:03+09:00",
-    "msg": "쇼츠 41 단톡방 소문: 대본·섬네일·srt"
    }
   ],
-  "commitCount": 422
+  "commitCount": 423
  },
  "eleven": {
   "used": 16493,
