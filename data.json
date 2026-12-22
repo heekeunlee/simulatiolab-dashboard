@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 08:57",
+ "generated": "2026-12-22 09:57",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -295,8 +295,8 @@
     "pt",
     "vi"
    ],
-   "youtube": "6ovJqQ_BFto",
-   "linked": true,
+   "youtube": null,
+   "linked": false,
    "thumb": "thumbs/12-wealth.jpg"
   },
   {
@@ -747,8 +747,8 @@
    "langs": [
     "en"
    ],
-   "youtube": null,
-   "linked": false
+   "youtube": "Js03YRw6cbs",
+   "linked": true
   },
   {
    "num": 32,
@@ -1111,6 +1111,13 @@
  ],
  "youtube": [
   {
+   "id": "Js03YRw6cbs",
+   "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
+   "published": "2026-12-22T00:00:24+00:00",
+   "views": 20,
+   "likes": 0
+  },
+  {
    "id": "7mcxnmr3794",
    "title": "The 37% Rule Has a Trap #shorts",
    "published": "2026-12-21T00:00:25+00:00",
@@ -1207,13 +1214,6 @@
    "published": "2026-11-09T00:10:39+00:00",
    "views": 665,
    "likes": 11
-  },
-  {
-   "id": "6ovJqQ_BFto",
-   "title": "Every Bet Is Fair. So Who Ends Up Rich? #shorts",
-   "published": "2026-11-07T00:00:29+00:00",
-   "views": 1016,
-   "likes": 11
   }
  ],
  "site": {
@@ -1222,6 +1222,16 @@
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "7ee025fe2",
+    "date": "2026-12-22T09:16:56+09:00",
+    "msg": "notes: 엘리베이터 쇼츠 고정 댓글 완료"
+   },
+   {
+    "hash": "6e16c9170",
+    "date": "2026-12-22T09:07:48+09:00",
+    "msg": "notes: 엘리베이터 쇼츠 공개 확인, 고정 댓글 재시도"
+   },
    {
     "hash": "27da8b05b",
     "date": "2026-12-22T00:01:12+09:00",
@@ -1271,19 +1281,9 @@
     "hash": "70a388506",
     "date": "2026-12-21T11:06:12+09:00",
     "msg": "퍼가기: 실험 페이지만 iframe 허용(_headers), 남의 iframe 안에서는 자동으로 출처 띠, ver. 2.2.7"
-   },
-   {
-    "hash": "f7edd14ce",
-    "date": "2026-12-21T11:04:02+09:00",
-    "msg": "실험 퍼가기(embed) 코드, 우측 상단 숫자를 실험·나라·영상 조회로, /yt·/ig 짧은 주소와 SNS 링크, ver. 2.2.6"
-   },
-   {
-    "hash": "eca3341d6",
-    "date": "2026-12-21T09:08:24+09:00",
-    "msg": "쇼츠 29(37% 법칙의 함정) 고정 댓글·사이트 연결, ver. 2.2.5"
    }
   ],
-  "commitCount": 434
+  "commitCount": 436
  },
  "eleven": {
   "used": 16493,
