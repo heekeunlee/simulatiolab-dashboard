@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 09:57",
+ "generated": "2026-12-22 10:28",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1114,8 +1114,8 @@
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 20,
-   "likes": 0
+   "views": 427,
+   "likes": 5
   },
   {
    "id": "7mcxnmr3794",
@@ -1217,7 +1217,7 @@
   }
  ],
  "site": {
-  "version": "2.3.1",
+  "version": "2.3.2",
   "liveVersion": "2.3.1",
   "experiments": 90,
   "languages": 11,
