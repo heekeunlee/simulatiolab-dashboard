@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 10:58",
+ "generated": "2026-12-22 11:58",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1114,7 +1114,7 @@
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 773,
+   "views": 861,
    "likes": 10
   },
   {
@@ -1217,11 +1217,26 @@
   }
  ],
  "site": {
-  "version": "2.3.3",
-  "liveVersion": "2.3.3",
+  "version": "2.3.4",
+  "liveVersion": "2.3.4",
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "29962a8bc",
+    "date": "2026-12-22T11:10:53+09:00",
+    "msg": "애드센스 정보 입력 완료, 검토 중"
+   },
+   {
+    "hash": "46ae178a3",
+    "date": "2026-12-22T11:01:25+09:00",
+    "msg": "애드센스 신청 기록(검토 요청), 지우면 안 되는 확인 항목 추가"
+   },
+   {
+    "hash": "1835d9f64",
+    "date": "2026-12-22T10:59:24+09:00",
+    "msg": "애드센스 소유확인 메타 태그·ads.txt(광고 스크립트는 아직 없음), ver. 2.3.4"
+   },
    {
     "hash": "ee3c933cd",
     "date": "2026-12-22T10:49:40+09:00",
@@ -1266,24 +1281,9 @@
     "hash": "511f4a4f6",
     "date": "2026-12-21T23:57:47+09:00",
     "msg": "사이트 인도네시아어 추가(11개 언어, 진짜 주소 /id/ 94쪽), 대시보드에 사이트 언어별 방문, ver. 2.3.0"
-   },
-   {
-    "hash": "50abdc733",
-    "date": "2026-12-21T21:11:00+09:00",
-    "msg": "notes: 밝은 첫 화면 배포 기록, AGENTS 결정 추가"
-   },
-   {
-    "hash": "32db40a94",
-    "date": "2026-12-21T21:09:06+09:00",
-    "msg": "첫 화면 밝은 크림 테마(살구·하늘빛, 남색 글자), ver. 2.2.9"
-   },
-   {
-    "hash": "ed175585e",
-    "date": "2026-12-21T20:09:31+09:00",
-    "msg": "릴스 30 고정 댓글, 인스타 조회 수 갱신"
    }
   ],
-  "commitCount": 440
+  "commitCount": 443
  },
  "eleven": {
   "used": 16493,
