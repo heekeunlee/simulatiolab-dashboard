@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 10:28",
+ "generated": "2026-12-22 10:58",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1114,8 +1114,8 @@
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 427,
-   "likes": 5
+   "views": 773,
+   "likes": 10
   },
   {
    "id": "7mcxnmr3794",
@@ -1217,11 +1217,31 @@
   }
  ],
  "site": {
-  "version": "2.3.2",
-  "liveVersion": "2.3.1",
+  "version": "2.3.3",
+  "liveVersion": "2.3.3",
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "ee3c933cd",
+    "date": "2026-12-22T10:49:40+09:00",
+    "msg": "notes: 2.3.3 기록"
+   },
+   {
+    "hash": "f876c10ff",
+    "date": "2026-12-22T10:47:54+09:00",
+    "msg": "휴대폰에서도 우상단 조회 칸(두 줄), 숫자는 10초 동안 빠르게→천천히 올라감, 짧은 언어 버튼, ver. 2.3.3"
+   },
+   {
+    "hash": "9a30097ca",
+    "date": "2026-12-22T10:30:41+09:00",
+    "msg": "notes: 우상단 조회 칸 2.3.2 기록"
+   },
+   {
+    "hash": "9e834a231",
+    "date": "2026-12-22T10:28:57+09:00",
+    "msg": "우상단 조회 칸: '번 돌려 본 세상' 문구, 굴러 올라가는 숫자, 오늘 늘어난 수, 유튜브·인스타 내역·링크 칸, ver. 2.3.2"
+   },
    {
     "hash": "7ee025fe2",
     "date": "2026-12-22T09:16:56+09:00",
@@ -1261,29 +1281,9 @@
     "hash": "ed175585e",
     "date": "2026-12-21T20:09:31+09:00",
     "msg": "릴스 30 고정 댓글, 인스타 조회 수 갱신"
-   },
-   {
-    "hash": "3907ea773",
-    "date": "2026-12-21T11:20:32+09:00",
-    "msg": "notes: 퍼가기 안내 페이지 기록"
-   },
-   {
-    "hash": "f7557b6e3",
-    "date": "2026-12-21T11:18:43+09:00",
-    "msg": "퍼가기 안내 페이지(/embed/, 10개 언어), 퍼가기 상자·푸터에서 연결, ver. 2.2.8"
-   },
-   {
-    "hash": "99649c029",
-    "date": "2026-12-21T11:08:05+09:00",
-    "msg": "notes: 퍼가기 iframe 허용 기록"
-   },
-   {
-    "hash": "70a388506",
-    "date": "2026-12-21T11:06:12+09:00",
-    "msg": "퍼가기: 실험 페이지만 iframe 허용(_headers), 남의 iframe 안에서는 자동으로 출처 띠, ver. 2.2.7"
    }
   ],
-  "commitCount": 436
+  "commitCount": 440
  },
  "eleven": {
   "used": 16493,
