@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 20:04",
+ "generated": "2026-12-22 21:04",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1114,7 +1114,7 @@
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 1237,
+   "views": 1273,
    "likes": 8
   },
   {
@@ -1218,10 +1218,15 @@
  ],
  "site": {
   "version": "2.3.4",
-  "liveVersion": "2.3.4",
+  "liveVersion": null,
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "9dab39fc7",
+    "date": "2026-12-22T20:31:17+09:00",
+    "msg": "notes: 릴스 31 고정 댓글 대기"
+   },
    {
     "hash": "29962a8bc",
     "date": "2026-12-22T11:10:53+09:00",
@@ -1276,19 +1281,9 @@
     "hash": "e23d4e7ab",
     "date": "2026-12-22T00:00:52+09:00",
     "msg": "공유 버튼·'방금 쇼츠 보고 오셨나요' 줄 베트남어·포르투갈어·인도네시아어 보충, ver. 2.3.1"
-   },
-   {
-    "hash": "511f4a4f6",
-    "date": "2026-12-21T23:57:47+09:00",
-    "msg": "사이트 인도네시아어 추가(11개 언어, 진짜 주소 /id/ 94쪽), 대시보드에 사이트 언어별 방문, ver. 2.3.0"
    }
   ],
-  "commitCount": 443
+  "commitCount": 444
  },
- "eleven": {
-  "used": 16493,
-  "limit": 30404,
-  "tier": "starter",
-  "reset": "2026-12-25"
- }
+ "eleven": null
 }
