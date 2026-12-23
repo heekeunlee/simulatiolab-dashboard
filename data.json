@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 10:07",
+ "generated": "2026-12-23 11:07",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1107,6 +1107,66 @@
    ],
    "youtube": null,
    "linked": false
+  },
+  {
+   "num": 50,
+   "base": "50-commons",
+   "name": "탕비실 간식은 왜 늘 바닥날까",
+   "series": "경제·사회",
+   "voice": "George",
+   "length": 18.9,
+   "exp": null,
+   "title": "Why Does the Office Snack Box Always Run Out? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 11:05",
+   "sizeMB": 33.6,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 51,
+   "base": "51-voting",
+   "name": "회식 메뉴, 투표 방식만 바꿔도 1등이 바뀐다",
+   "series": "경제·사회",
+   "voice": "George",
+   "length": 18.4,
+   "exp": null,
+   "title": "Same Votes, Same People. Who Wins the Team Dinner? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 11:04",
+   "sizeMB": 29.9,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 52,
+   "base": "52-filterbubble",
+   "name": "좋아요만 누르면 피드는 어떻게 될까",
+   "series": "사람·심리",
+   "voice": "Alice",
+   "length": 19.6,
+   "exp": null,
+   "title": "Like Only What You Like. What Happens to Your Feed? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 11:05",
+   "sizeMB": 22.1,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
   }
  ],
  "youtube": [
@@ -1223,70 +1283,70 @@
   "languages": 11,
   "commits": [
    {
-    "hash": "5f68c0d62",
-    "date": "2026-12-23T10:03:27+09:00",
-    "msg": "맥미니 자동 고정 댓글(tools/pin, launchd 09:05·20:07, 실패 2번이면 메일)"
+    "hash": "4f274b5ea",
+    "date": "2026-12-23T11:02:57+09:00",
+    "msg": "네이버 5~12편 전용판 올릴 날 정함"
    },
    {
-    "hash": "3b78abb98",
-    "date": "2026-12-23T09:57:07+09:00",
+    "hash": "f7390ecbd",
+    "date": "2026-12-23T10:57:10+09:00",
+    "msg": "네이버 블로그 게시 현황 확인(1~4편), 3편 중복 알림"
+   },
+   {
+    "hash": "cb2c2cf24",
+    "date": "2026-12-23T10:54:35+09:00",
+    "msg": "notes: 보고 개선 작업"
+   },
+   {
+    "hash": "2fb4a20ec",
+    "date": "2026-12-23T10:54:06+09:00",
+    "msg": "improve-log: 12/23 보고 개선 기록"
+   },
+   {
+    "hash": "ae67d2161",
+    "date": "2026-12-23T10:53:57+09:00",
+    "msg": "아침 보고 고침: 조회 증가 계산(15편 목록 교체 보정), Cloudflare 불완전 표시, 지침 묵은 항목 정리, 끝난 할 일 2개 닫음"
+   },
+   {
+    "hash": "c94510302",
+    "date": "2026-12-23T10:52:27+09:00",
+    "msg": "아침 보고 개선: 실제 예약·자동 고정 댓글 결과 넣기, 매일 09:40 보고 읽고 고치는 작업(improve.sh), 묵은 할 일 정리"
+   },
+   {
+    "hash": "48dc2f798",
+    "date": "2026-12-23T10:45:31+09:00",
+    "msg": "notes: 맥미니 Business Suite 로그인"
+   },
+   {
+    "hash": "1b46f6e1a",
+    "date": "2026-12-23T10:26:50+09:00",
+    "msg": "notes: 자동 고정 댓글 시험 성공, 로그인 갱신 할 일"
+   },
+   {
+    "hash": "472586470",
+    "date": "2026-12-23T10:26:33+09:00",
+    "msg": "[자동] 유튜브 30(groupphoto, 0oyBwZgwUwc) 고정 댓글 완료"
+   },
+   {
+    "hash": "347966e4a",
+    "date": "2026-12-23T10:22:37+09:00",
     "msg": "[자동] 유튜브 30(groupphoto, 0oyBwZgwUwc) 고정 댓글 실패 1"
    },
    {
-    "hash": "22a33f063",
-    "date": "2026-12-23T09:18:32+09:00",
-    "msg": "notes: 맥미니 크롬 설치"
+    "hash": "ee86f3cca",
+    "date": "2026-12-23T10:22:16+09:00",
+    "msg": "[자동] 유튜브 30(groupphoto, 0oyBwZgwUwc) 고정 댓글 실패 1"
    },
    {
-    "hash": "98af3b0d9",
-    "date": "2026-12-23T09:06:01+09:00",
-    "msg": "todo 정리: 끝난 항목 닫기, 고정 댓글 진행 갱신"
-   },
-   {
-    "hash": "7a4a37da3",
-    "date": "2026-12-23T09:05:37+09:00",
-    "msg": "notes: 유튜브 30 고정 댓글"
-   },
-   {
-    "hash": "f69779914",
-    "date": "2026-12-23T08:51:00+09:00",
-    "msg": "릴스 31 고정 댓글, ig.json 조회 갱신"
-   },
-   {
-    "hash": "9dab39fc7",
-    "date": "2026-12-22T20:31:17+09:00",
-    "msg": "notes: 릴스 31 고정 댓글 대기"
-   },
-   {
-    "hash": "29962a8bc",
-    "date": "2026-12-22T11:10:53+09:00",
-    "msg": "애드센스 정보 입력 완료, 검토 중"
-   },
-   {
-    "hash": "46ae178a3",
-    "date": "2026-12-22T11:01:25+09:00",
-    "msg": "애드센스 신청 기록(검토 요청), 지우면 안 되는 확인 항목 추가"
-   },
-   {
-    "hash": "1835d9f64",
-    "date": "2026-12-22T10:59:24+09:00",
-    "msg": "애드센스 소유확인 메타 태그·ads.txt(광고 스크립트는 아직 없음), ver. 2.3.4"
-   },
-   {
-    "hash": "ee3c933cd",
-    "date": "2026-12-22T10:49:40+09:00",
-    "msg": "notes: 2.3.3 기록"
-   },
-   {
-    "hash": "f876c10ff",
-    "date": "2026-12-22T10:47:54+09:00",
-    "msg": "휴대폰에서도 우상단 조회 칸(두 줄), 숫자는 10초 동안 빠르게→천천히 올라감, 짧은 언어 버튼, ver. 2.3.3"
+    "hash": "5f68c0d62",
+    "date": "2026-12-23T10:03:27+09:00",
+    "msg": "맥미니 자동 고정 댓글(tools/pin, launchd 09:05·20:07, 실패 2번이면 메일)"
    }
   ],
-  "commitCount": 450
+  "commitCount": 461
  },
  "eleven": {
-  "used": 16493,
+  "used": 20152,
   "limit": 30404,
   "tier": "starter",
   "reset": "2026-12-25"
