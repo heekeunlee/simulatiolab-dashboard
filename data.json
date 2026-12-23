@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 20:12",
+ "generated": "2026-12-23 21:13",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1355,7 +1355,7 @@
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 1316,
+   "views": 1315,
    "likes": 8
   },
   {
@@ -1457,6 +1457,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "3be366acf",
+    "date": "2026-12-23T20:22:52+09:00",
+    "msg": "notes: 릴스 61 예약 완료, 3차 24개 예약 끝"
+   },
+   {
     "hash": "2b18763df",
     "date": "2026-12-23T20:08:33+09:00",
     "msg": "[자동] 인스타 릴스 32(boarding) 고정 댓글 완료"
@@ -1510,14 +1515,9 @@
     "hash": "4f274b5ea",
     "date": "2026-12-23T11:02:57+09:00",
     "msg": "네이버 5~12편 전용판 올릴 날 정함"
-   },
-   {
-    "hash": "f7390ecbd",
-    "date": "2026-12-23T10:57:10+09:00",
-    "msg": "네이버 블로그 게시 현황 확인(1~4편), 3편 중복 알림"
    }
   ],
-  "commitCount": 471
+  "commitCount": 472
  },
  "eleven": {
   "used": 29439,
