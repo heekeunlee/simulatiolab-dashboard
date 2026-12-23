@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 12:08",
+ "generated": "2026-12-23 13:09",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1131,12 +1131,12 @@
   {
    "num": 51,
    "base": "51-voting",
-   "name": "회식 메뉴, 투표 방식만 바꿔도 1등이 바뀐다",
+   "name": "쇼츠 51 v3 · 같은 표, 1등이 셋? 회식 메뉴 투표",
    "series": "경제·사회",
    "voice": "George",
    "length": 18.4,
    "exp": null,
-   "title": "Same Votes, Same People. Who Wins the Team Dinner? #shorts",
+   "title": "Same Votes, 3 Different Winners? Team Dinner Edition #shorts",
    "rendered": true,
    "renderedAt": "12-23 11:04",
    "sizeMB": 29.9,
@@ -1151,12 +1151,12 @@
   {
    "num": 52,
    "base": "52-filterbubble",
-   "name": "좋아요만 누르면 피드는 어떻게 될까",
+   "name": "쇼츠 52 v3 · 좋아요만 눌렀는데, 왜 끝으로 갈까",
    "series": "사람·심리",
    "voice": "Alice",
    "length": 19.6,
    "exp": null,
-   "title": "Like Only What You Like. What Happens to Your Feed? #shorts",
+   "title": "You Only Tapped Like. Why End Up at the Edge? #shorts",
    "rendered": true,
    "renderedAt": "12-23 11:05",
    "sizeMB": 22.1,
@@ -1171,12 +1171,12 @@
   {
    "num": 53,
    "base": "53-fashion",
-   "name": "작년에 촌스럽던 옷이 왜 다시 유행할까",
+   "name": "촌스럽던 옷이 또 유행?",
    "series": "사람·심리",
    "voice": "Alice",
    "length": 18.4,
    "exp": null,
-   "title": "Why Do Last Year's Uncool Clothes Come Back? #shorts",
+   "title": "Uncool Last Year, Cool Again. Who Drives Fashion? #shorts",
    "rendered": true,
    "renderedAt": "12-23 11:16",
    "sizeMB": 40.7,
@@ -1191,12 +1191,12 @@
   {
    "num": 54,
    "base": "54-skilltrap",
-   "name": "신입 때 잡일만 맡으면 경력이 멈출까",
+   "name": "쇼츠 54 v3 · 실력 똑같은데 연봉 3배? 잡일의 덫",
    "series": "경제·사회",
    "voice": "George",
    "length": 19.8,
    "exp": null,
-   "title": "Your First Job Is All Chores. Does Your Career Stall? #shorts",
+   "title": "Same Skills, 3× the Pay? The First-Job Chore Trap #shorts",
    "rendered": true,
    "renderedAt": "12-23 11:10",
    "sizeMB": 42.5,
@@ -1211,12 +1211,12 @@
   {
    "num": 55,
    "base": "55-cooperation",
-   "name": "착한 사람은 손해만 볼까",
+   "name": "쇼츠 55 v3 · 착하면 손해만 볼까",
    "series": "사람·심리",
    "voice": "Alice",
    "length": 19.1,
    "exp": null,
-   "title": "Are Nice People Always the Losers? #shorts",
+   "title": "Do Nice People Always Lose? #shorts",
    "rendered": true,
    "renderedAt": "12-23 11:17",
    "sizeMB": 31.7,
@@ -1229,14 +1229,34 @@
    "linked": false
   },
   {
+   "num": 56,
+   "base": "56-auction",
+   "name": "경매 이겼는데 손해?",
+   "series": "경제·사회",
+   "voice": "George",
+   "length": 15.0,
+   "exp": null,
+   "title": "You Won the Auction. So Why Did You Lose? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 12:29",
+   "sizeMB": 22.9,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
    "num": 57,
    "base": "57-hitsong",
-   "name": "1등 곡은 실력일까, 운일까",
+   "name": "쇼츠 57 v3 · 제일 좋은 곡, 1등 못 한다?",
    "series": "역사·통계",
    "voice": "Daniel",
    "length": 19.8,
    "exp": null,
-   "title": "Is the #1 Song Talent or Luck? #shorts",
+   "title": "The Best Song Isn't #1? Hide the Charts #shorts",
    "rendered": true,
    "renderedAt": "12-23 11:16",
    "sizeMB": 35.6,
@@ -1247,6 +1267,80 @@
    ],
    "youtube": null,
    "linked": false
+  },
+  {
+   "num": 58,
+   "base": "58-sandpile",
+   "name": "모래 한 알이 눈사태를 부를까",
+   "series": "자연",
+   "voice": "Lily",
+   "length": 15.2,
+   "exp": null,
+   "title": "Can One Grain of Sand Bring the Whole Pile Down? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 12:37",
+   "sizeMB": 31.3,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 59,
+   "base": "59-murmuration",
+   "name": "리더 없이 한 몸처럼?",
+   "series": "자연",
+   "voice": "Lily",
+   "length": 16.0,
+   "exp": null,
+   "title": "No Leader. So How Does a Flock Fly as One? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 12:39",
+   "sizeMB": 52.3,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 60,
+   "base": "60-monkey",
+   "name": "고양이가 키보드를 밟으면 햄릿이 나올까?",
+   "series": "역사·통계",
+   "voice": "Daniel",
+   "length": 16.8,
+   "exp": null,
+   "title": "Can a Cat Walking on a Keyboard Type Hamlet? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 12:38",
+   "sizeMB": 20.1,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 61,
+   "base": "61-zipf",
+   "name": "우리가 제일 많이 쓰는 단어는 몇 개뿐일까",
+   "series": "역사·통계",
+   "voice": "Daniel",
+   "length": 15.2,
+   "exp": null,
+   "title": "3,000 Words. How Many Do We Actually Use? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 12:41",
+   "sizeMB": 24.4,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
   }
  ],
  "youtube": [
@@ -1254,7 +1348,7 @@
    "id": "0oyBwZgwUwc",
    "title": "20 People, 1 Group Photo. How Many Shots Until Nobody Blinks? #shorts",
    "published": "2026-12-23T00:00:15+00:00",
-   "views": 0,
+   "views": 2,
    "likes": 0
   },
   {
@@ -1363,6 +1457,21 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "e1150f380",
+    "date": "2026-12-23T12:44:50+09:00",
+    "msg": "notes: 3차 묶음 12편 v3 완성"
+   },
+   {
+    "hash": "e98c25355",
+    "date": "2026-12-23T12:10:55+09:00",
+    "msg": "notes: v3 본보기·지시 추가"
+   },
+   {
+    "hash": "f81c82f83",
+    "date": "2026-12-23T12:10:52+09:00",
+    "msg": "결정: 새 쇼츠는 제작 기준 v3로 확정"
+   },
+   {
     "hash": "3a955dbc0",
     "date": "2026-12-23T11:16:33+09:00",
     "msg": "쇼츠 제작 기준 v3(시청 유지 우선)"
@@ -1406,27 +1515,12 @@
     "hash": "ae67d2161",
     "date": "2026-12-23T10:53:57+09:00",
     "msg": "아침 보고 고침: 조회 증가 계산(15편 목록 교체 보정), Cloudflare 불완전 표시, 지침 묵은 항목 정리, 끝난 할 일 2개 닫음"
-   },
-   {
-    "hash": "c94510302",
-    "date": "2026-12-23T10:52:27+09:00",
-    "msg": "아침 보고 개선: 실제 예약·자동 고정 댓글 결과 넣기, 매일 09:40 보고 읽고 고치는 작업(improve.sh), 묵은 할 일 정리"
-   },
-   {
-    "hash": "48dc2f798",
-    "date": "2026-12-23T10:45:31+09:00",
-    "msg": "notes: 맥미니 Business Suite 로그인"
-   },
-   {
-    "hash": "1b46f6e1a",
-    "date": "2026-12-23T10:26:50+09:00",
-    "msg": "notes: 자동 고정 댓글 시험 성공, 로그인 갱신 할 일"
    }
   ],
-  "commitCount": 465
+  "commitCount": 468
  },
  "eleven": {
-  "used": 22526,
+  "used": 29439,
   "limit": 30404,
   "tier": "starter",
   "reset": "2026-12-25"
