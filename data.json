@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 11:07",
+ "generated": "2026-12-23 12:08",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1167,6 +1167,86 @@
    ],
    "youtube": null,
    "linked": false
+  },
+  {
+   "num": 53,
+   "base": "53-fashion",
+   "name": "작년에 촌스럽던 옷이 왜 다시 유행할까",
+   "series": "사람·심리",
+   "voice": "Alice",
+   "length": 18.4,
+   "exp": null,
+   "title": "Why Do Last Year's Uncool Clothes Come Back? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 11:16",
+   "sizeMB": 40.7,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 54,
+   "base": "54-skilltrap",
+   "name": "신입 때 잡일만 맡으면 경력이 멈출까",
+   "series": "경제·사회",
+   "voice": "George",
+   "length": 19.8,
+   "exp": null,
+   "title": "Your First Job Is All Chores. Does Your Career Stall? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 11:10",
+   "sizeMB": 42.5,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 55,
+   "base": "55-cooperation",
+   "name": "착한 사람은 손해만 볼까",
+   "series": "사람·심리",
+   "voice": "Alice",
+   "length": 19.1,
+   "exp": null,
+   "title": "Are Nice People Always the Losers? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 11:17",
+   "sizeMB": 31.7,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 57,
+   "base": "57-hitsong",
+   "name": "1등 곡은 실력일까, 운일까",
+   "series": "역사·통계",
+   "voice": "Daniel",
+   "length": 19.8,
+   "exp": null,
+   "title": "Is the #1 Song Talent or Luck? #shorts",
+   "rendered": true,
+   "renderedAt": "12-23 11:16",
+   "sizeMB": 35.6,
+   "thumbs": [],
+   "srt": true,
+   "langs": [
+    "en"
+   ],
+   "youtube": null,
+   "linked": false
   }
  ],
  "youtube": [
@@ -1283,6 +1363,26 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "3a955dbc0",
+    "date": "2026-12-23T11:16:33+09:00",
+    "msg": "쇼츠 제작 기준 v3(시청 유지 우선)"
+   },
+   {
+    "hash": "ed25ab81d",
+    "date": "2026-12-23T11:15:23+09:00",
+    "msg": "notes: 첫 1.5초 장면 비교"
+   },
+   {
+    "hash": "38897719d",
+    "date": "2026-12-23T11:14:55+09:00",
+    "msg": "notes: 쇼츠 시청 유지 자료(Studio 계속 시청함·평균 조회율)"
+   },
+   {
+    "hash": "bda56b9b2",
+    "date": "2026-12-23T11:14:01+09:00",
+    "msg": "결정: 숏폼 제1목표는 시청 유지(초기 이탈 막기)"
+   },
+   {
     "hash": "4f274b5ea",
     "date": "2026-12-23T11:02:57+09:00",
     "msg": "네이버 5~12편 전용판 올릴 날 정함"
@@ -1321,32 +1421,12 @@
     "hash": "1b46f6e1a",
     "date": "2026-12-23T10:26:50+09:00",
     "msg": "notes: 자동 고정 댓글 시험 성공, 로그인 갱신 할 일"
-   },
-   {
-    "hash": "472586470",
-    "date": "2026-12-23T10:26:33+09:00",
-    "msg": "[자동] 유튜브 30(groupphoto, 0oyBwZgwUwc) 고정 댓글 완료"
-   },
-   {
-    "hash": "347966e4a",
-    "date": "2026-12-23T10:22:37+09:00",
-    "msg": "[자동] 유튜브 30(groupphoto, 0oyBwZgwUwc) 고정 댓글 실패 1"
-   },
-   {
-    "hash": "ee86f3cca",
-    "date": "2026-12-23T10:22:16+09:00",
-    "msg": "[자동] 유튜브 30(groupphoto, 0oyBwZgwUwc) 고정 댓글 실패 1"
-   },
-   {
-    "hash": "5f68c0d62",
-    "date": "2026-12-23T10:03:27+09:00",
-    "msg": "맥미니 자동 고정 댓글(tools/pin, launchd 09:05·20:07, 실패 2번이면 메일)"
    }
   ],
-  "commitCount": 461
+  "commitCount": 465
  },
  "eleven": {
-  "used": 20152,
+  "used": 22526,
   "limit": 30404,
   "tier": "starter",
   "reset": "2026-12-25"
