@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 14:09",
+ "generated": "2026-12-23 15:10",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1355,7 +1355,7 @@
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 1310,
+   "views": 1313,
    "likes": 8
   },
   {
@@ -1451,11 +1451,21 @@
   }
  ],
  "site": {
-  "version": "2.3.4",
-  "liveVersion": "2.3.4",
+  "version": "2.3.5",
+  "liveVersion": "2.3.5",
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "3e9838eca",
+    "date": "2026-12-23T14:25:46+09:00",
+    "msg": "notes: 3차 예약 기록, 4차 판단 할 일"
+   },
+   {
+    "hash": "cdf8e8336",
+    "date": "2026-12-23T14:25:25+09:00",
+    "msg": "3차 쇼츠 12편(50~61) 사이트 연결(공개일부터 표시)·자동 고정 댓글 일정 추가, ver. 2.3.5"
+   },
    {
     "hash": "e1150f380",
     "date": "2026-12-23T12:44:50+09:00",
@@ -1505,19 +1515,9 @@
     "hash": "cb2c2cf24",
     "date": "2026-12-23T10:54:35+09:00",
     "msg": "notes: 보고 개선 작업"
-   },
-   {
-    "hash": "2fb4a20ec",
-    "date": "2026-12-23T10:54:06+09:00",
-    "msg": "improve-log: 12/23 보고 개선 기록"
-   },
-   {
-    "hash": "ae67d2161",
-    "date": "2026-12-23T10:53:57+09:00",
-    "msg": "아침 보고 고침: 조회 증가 계산(15편 목록 교체 보정), Cloudflare 불완전 표시, 지침 묵은 항목 정리, 끝난 할 일 2개 닫음"
    }
   ],
-  "commitCount": 468
+  "commitCount": 470
  },
  "eleven": {
   "used": 29439,
