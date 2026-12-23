@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 09:07",
+ "generated": "2026-12-23 10:07",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -727,8 +727,8 @@
    "langs": [
     "en"
    ],
-   "youtube": null,
-   "linked": false
+   "youtube": "0oyBwZgwUwc",
+   "linked": true
   },
   {
    "num": 31,
@@ -1111,10 +1111,17 @@
  ],
  "youtube": [
   {
+   "id": "0oyBwZgwUwc",
+   "title": "20 People, 1 Group Photo. How Many Shots Until Nobody Blinks? #shorts",
+   "published": "2026-12-23T00:00:15+00:00",
+   "views": 0,
+   "likes": 0
+  },
+  {
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 1304,
+   "views": 1310,
    "likes": 8
   },
   {
@@ -1207,13 +1214,6 @@
    "published": "2026-11-10T00:00:14+00:00",
    "views": 1820,
    "likes": 31
-  },
-  {
-   "id": "1HBnFlR6kw8",
-   "title": "Almost Equal Rivals Are 91× More Likely to Clash. Why? #shorts",
-   "published": "2026-11-09T00:10:39+00:00",
-   "views": 665,
-   "likes": 11
   }
  ],
  "site": {
@@ -1222,6 +1222,21 @@
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "5f68c0d62",
+    "date": "2026-12-23T10:03:27+09:00",
+    "msg": "맥미니 자동 고정 댓글(tools/pin, launchd 09:05·20:07, 실패 2번이면 메일)"
+   },
+   {
+    "hash": "3b78abb98",
+    "date": "2026-12-23T09:57:07+09:00",
+    "msg": "[자동] 유튜브 30(groupphoto, 0oyBwZgwUwc) 고정 댓글 실패 1"
+   },
+   {
+    "hash": "22a33f063",
+    "date": "2026-12-23T09:18:32+09:00",
+    "msg": "notes: 맥미니 크롬 설치"
+   },
    {
     "hash": "98af3b0d9",
     "date": "2026-12-23T09:06:01+09:00",
@@ -1266,24 +1281,9 @@
     "hash": "f876c10ff",
     "date": "2026-12-22T10:47:54+09:00",
     "msg": "휴대폰에서도 우상단 조회 칸(두 줄), 숫자는 10초 동안 빠르게→천천히 올라감, 짧은 언어 버튼, ver. 2.3.3"
-   },
-   {
-    "hash": "9a30097ca",
-    "date": "2026-12-22T10:30:41+09:00",
-    "msg": "notes: 우상단 조회 칸 2.3.2 기록"
-   },
-   {
-    "hash": "9e834a231",
-    "date": "2026-12-22T10:28:57+09:00",
-    "msg": "우상단 조회 칸: '번 돌려 본 세상' 문구, 굴러 올라가는 숫자, 오늘 늘어난 수, 유튜브·인스타 내역·링크 칸, ver. 2.3.2"
-   },
-   {
-    "hash": "7ee025fe2",
-    "date": "2026-12-22T09:16:56+09:00",
-    "msg": "notes: 엘리베이터 쇼츠 고정 댓글 완료"
    }
   ],
-  "commitCount": 447
+  "commitCount": 450
  },
  "eleven": {
   "used": 16493,
