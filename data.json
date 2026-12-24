@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 08:15",
+ "generated": "2026-12-24 09:15",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -765,8 +765,8 @@
    "thumbs": [],
    "srt": false,
    "langs": [],
-   "youtube": null,
-   "linked": false
+   "youtube": "6fLpoLi5jJc",
+   "linked": true
   },
   {
    "num": 33,
@@ -1345,6 +1345,13 @@
  ],
  "youtube": [
   {
+   "id": "6fLpoLi5jJc",
+   "title": "Why Do Airlines Board Back to Front? #shorts",
+   "published": "2026-12-24T00:00:00+00:00",
+   "views": 10,
+   "likes": 0
+  },
+  {
    "id": "0oyBwZgwUwc",
    "title": "20 People, 1 Group Photo. How Many Shots Until Nobody Blinks? #shorts",
    "published": "2026-12-23T00:00:15+00:00",
@@ -1441,13 +1448,6 @@
    "published": "2026-11-10T09:00:06+00:00",
    "views": 49,
    "likes": 3
-  },
-  {
-   "id": "w82lSLfWws4",
-   "title": "Fast Car vs Slow Car Through 8 Timed Lights. Who Wins? #shorts",
-   "published": "2026-11-10T00:00:14+00:00",
-   "views": 1820,
-   "likes": 31
   }
  ],
  "site": {
@@ -1456,6 +1456,11 @@
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "098ff59a3",
+    "date": "2026-12-24T09:06:13+09:00",
+    "msg": "[자동] 유튜브 32(boarding, 6fLpoLi5jJc) 고정 댓글 완료"
+   },
    {
     "hash": "3be366acf",
     "date": "2026-12-23T20:22:52+09:00",
@@ -1510,14 +1515,9 @@
     "hash": "bda56b9b2",
     "date": "2026-12-23T11:14:01+09:00",
     "msg": "결정: 숏폼 제1목표는 시청 유지(초기 이탈 막기)"
-   },
-   {
-    "hash": "4f274b5ea",
-    "date": "2026-12-23T11:02:57+09:00",
-    "msg": "네이버 5~12편 전용판 올릴 날 정함"
    }
   ],
-  "commitCount": 472
+  "commitCount": 473
  },
  "eleven": {
   "used": 29439,
