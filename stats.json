@@ -27,8 +27,8 @@
   "VN"
  ],
  "yt": 23816,
- "ig": 29867,
- "igAsOf": "2026-12-23",
+ "ig": 29913,
+ "igAsOf": "2026-12-24",
  "langs": {
   "ko": 740,
   "en": 150,
@@ -44,11 +44,11 @@
  },
  "langsDays": 30,
  "nCountries": 25,
- "views": 53683,
- "updated": "2026-12-24 14:23",
+ "views": 53729,
+ "updated": "2026-12-24 20:32",
  "base": {
   "date": "2026-12-24",
   "views": 53627
  },
- "todayViews": 56
+ "todayViews": 102
 }

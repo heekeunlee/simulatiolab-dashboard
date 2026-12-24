@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 19:32",
+ "generated": "2026-12-24 20:32",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1348,14 +1348,14 @@
    "id": "6fLpoLi5jJc",
    "title": "Why Do Airlines Board Back to Front? #shorts",
    "published": "2026-12-24T00:00:00+00:00",
-   "views": 1020,
+   "views": 1019,
    "likes": 4
   },
   {
    "id": "0oyBwZgwUwc",
    "title": "20 People, 1 Group Photo. How Many Shots Until Nobody Blinks? #shorts",
    "published": "2026-12-23T00:00:15+00:00",
-   "views": 46,
+   "views": 45,
    "likes": 0
   },
   {
@@ -1457,6 +1457,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "0d590549e",
+    "date": "2026-12-24T20:08:38+09:00",
+    "msg": "[자동] 인스타 릴스 33(luckyshop) 고정 댓글 완료"
+   },
+   {
     "hash": "b86d64656",
     "date": "2026-12-24T09:41:48+09:00",
     "msg": "아침 보고 개선(12/24): 새 영상 제목 빈칸·채널 전체 조회·Cloudflare 표본값·애드센스 상태·할 일 정리"
@@ -1510,14 +1515,9 @@
     "hash": "ed25ab81d",
     "date": "2026-12-23T11:15:23+09:00",
     "msg": "notes: 첫 1.5초 장면 비교"
-   },
-   {
-    "hash": "38897719d",
-    "date": "2026-12-23T11:14:55+09:00",
-    "msg": "notes: 쇼츠 시청 유지 자료(Studio 계속 시청함·평균 조회율)"
    }
   ],
-  "commitCount": 474
+  "commitCount": 475
  },
  "eleven": {
   "used": 29439,
