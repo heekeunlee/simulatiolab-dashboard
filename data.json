@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 09:35",
+ "generated": "2026-12-25 10:35",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1348,14 +1348,14 @@
    "id": "V37_Jl4mMo8",
    "title": "This Shop Sold Almost 50 Jackpot Winners. Is It Lucky? #shorts",
    "published": "2026-12-25T00:00:11+00:00",
-   "views": 14,
-   "likes": 0
+   "views": 52,
+   "likes": 1
   },
   {
    "id": "6fLpoLi5jJc",
    "title": "Why Do Airlines Board Back to Front? #shorts",
    "published": "2026-12-24T00:00:00+00:00",
-   "views": 1024,
+   "views": 1025,
    "likes": 4
   },
   {
@@ -1457,6 +1457,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "b940c1089",
+    "date": "2026-12-25T09:41:35+09:00",
+    "msg": "아침 보고 개선(12/25): Cloudflare 빈 자료 다시 묻기·일본 방문 0 오표시·할 일 날짜 정리"
+   },
+   {
     "hash": "33c8a7f8e",
     "date": "2026-12-25T09:06:04+09:00",
     "msg": "[자동] 유튜브 33(luckyshop, V37_Jl4mMo8) 고정 댓글 완료"
@@ -1510,14 +1515,9 @@
     "hash": "f81c82f83",
     "date": "2026-12-23T12:10:52+09:00",
     "msg": "결정: 새 쇼츠는 제작 기준 v3로 확정"
-   },
-   {
-    "hash": "3a955dbc0",
-    "date": "2026-12-23T11:16:33+09:00",
-    "msg": "쇼츠 제작 기준 v3(시청 유지 우선)"
    }
   ],
-  "commitCount": 476
+  "commitCount": 477
  },
  "eleven": {
   "used": 29439,
