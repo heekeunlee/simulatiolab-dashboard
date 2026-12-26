@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 12:58",
+ "generated": "2026-12-26 14:05",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1348,8 +1348,8 @@
    "id": "PuYUUcb9_yo",
    "title": "He Called 13 Coin Flips in a Row. Genius? #shorts",
    "published": "2026-12-26T00:00:29+00:00",
-   "views": 662,
-   "likes": 5
+   "views": 780,
+   "likes": 4
   },
   {
    "id": "V37_Jl4mMo8",
@@ -1376,14 +1376,14 @@
    "id": "Js03YRw6cbs",
    "title": "You Want to Go Down. Why Does It Always Come Going Up? #shorts",
    "published": "2026-12-22T00:00:24+00:00",
-   "views": 1318,
+   "views": 1320,
    "likes": 8
   },
   {
    "id": "7mcxnmr3794",
    "title": "The 37% Rule Has a Trap #shorts",
    "published": "2026-12-21T00:00:25+00:00",
-   "views": 125,
+   "views": 126,
    "likes": 1
   },
   {
@@ -1404,14 +1404,14 @@
    "id": "CkFnlk4zI80",
    "title": "One Bus Runs 2 Seconds Late. 6 Hours Later, This. #shorts",
    "published": "2026-11-18T00:00:00+00:00",
-   "views": 736,
+   "views": 737,
    "likes": 6
   },
   {
    "id": "LawCvY_kLJg",
    "title": "Cutting in Line Saves Time. Why Doesn't Everyone Cut? #shorts",
    "published": "2026-11-17T00:00:38+00:00",
-   "views": 1398,
+   "views": 1399,
    "likes": 7
   },
   {
@@ -1439,7 +1439,7 @@
    "id": "2eSAk2eJ-Qc",
    "title": "7 Seats. Only 3 People Sit. Why? #shorts",
    "published": "2026-11-13T00:00:19+00:00",
-   "views": 235,
+   "views": 236,
    "likes": 4
   },
   {
@@ -1451,11 +1451,36 @@
   }
  ],
  "site": {
-  "version": "2.3.5",
+  "version": "2.3.6",
   "liveVersion": "2.3.5",
-  "experiments": 90,
+  "experiments": 92,
   "languages": 11,
   "commits": [
+   {
+    "hash": "1c838dd74",
+    "date": "2026-12-26T13:54:36+09:00",
+    "msg": "숏폼 전략 v4: 주제 점수표·시기별 시리즈·보낼 사람 콕 집기"
+   },
+   {
+    "hash": "5b1aafe27",
+    "date": "2026-12-26T13:52:17+09:00",
+    "msg": "예약 4건 옮김(공항 시리즈 자리), 고정 댓글 일정 반영"
+   },
+   {
+    "hash": "1531a24c1",
+    "date": "2026-12-26T13:48:38+09:00",
+    "msg": "AGENTS: 유튜브 쇼츠 한국어 전환 시험(12/27~29, 하루 2편 예외)"
+   },
+   {
+    "hash": "e87d3f2e7",
+    "date": "2026-12-26T13:31:23+09:00",
+    "msg": "notes: 릴스 32 탑승 앱 인사이트(건너뛰기 28.7%, 평균 15초/19초)"
+   },
+   {
+    "hash": "271e4ad4e",
+    "date": "2026-12-26T13:22:37+09:00",
+    "msg": "notes: 릴스 32 탑승 5만 조회 기록"
+   },
    {
     "hash": "e02758385",
     "date": "2026-12-26T09:41:42+09:00",
@@ -1490,37 +1515,12 @@
     "hash": "b86d64656",
     "date": "2026-12-24T09:41:48+09:00",
     "msg": "아침 보고 개선(12/24): 새 영상 제목 빈칸·채널 전체 조회·Cloudflare 표본값·애드센스 상태·할 일 정리"
-   },
-   {
-    "hash": "098ff59a3",
-    "date": "2026-12-24T09:06:13+09:00",
-    "msg": "[자동] 유튜브 32(boarding, 6fLpoLi5jJc) 고정 댓글 완료"
-   },
-   {
-    "hash": "3be366acf",
-    "date": "2026-12-23T20:22:52+09:00",
-    "msg": "notes: 릴스 61 예약 완료, 3차 24개 예약 끝"
-   },
-   {
-    "hash": "2b18763df",
-    "date": "2026-12-23T20:08:33+09:00",
-    "msg": "[자동] 인스타 릴스 32(boarding) 고정 댓글 완료"
-   },
-   {
-    "hash": "3e9838eca",
-    "date": "2026-12-23T14:25:46+09:00",
-    "msg": "notes: 3차 예약 기록, 4차 판단 할 일"
-   },
-   {
-    "hash": "cdf8e8336",
-    "date": "2026-12-23T14:25:25+09:00",
-    "msg": "3차 쇼츠 12편(50~61) 사이트 연결(공개일부터 표시)·자동 고정 댓글 일정 추가, ver. 2.3.5"
    }
   ],
-  "commitCount": 480
+  "commitCount": 485
  },
  "eleven": {
-  "used": 0,
+  "used": 731,
   "limit": 30965,
   "tier": "starter",
   "reset": "2027-01-25"
