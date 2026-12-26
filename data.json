@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 19:08",
+ "generated": "2026-12-26 20:09",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1583,6 +1583,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "8960e16c5",
+    "date": "2026-12-26T20:09:05+09:00",
+    "msg": "[자동] 인스타 릴스 35(zombie) 고정 댓글 완료"
+   },
+   {
     "hash": "e4bae1462",
     "date": "2026-12-26T16:45:57+09:00",
     "msg": "쇼츠 66~68 완성 기록"
@@ -1636,14 +1641,9 @@
     "hash": "d32cf6650",
     "date": "2026-12-26T14:34:14+09:00",
     "msg": "공항 시리즈 2·3탄 실험 추가(비행기 내리기 deplane, 수하물 벨트 baggage, 11개 언어 AI 번역), 예약 옮긴 쇼츠 연결 날짜, 3·4차 쇼츠 대본·표지, ver. 2.3.6"
-   },
-   {
-    "hash": "1fe5cc669",
-    "date": "2026-12-26T14:07:50+09:00",
-    "msg": "notes: 유튜브 한국어 시험 3편 예약 기록"
    }
   ],
-  "commitCount": 498
+  "commitCount": 499
  },
  "eleven": {
   "used": 3106,
