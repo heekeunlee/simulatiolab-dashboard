@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 14:05",
+ "generated": "2026-12-26 15:07",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1341,6 +1341,78 @@
    "langs": [],
    "youtube": null,
    "linked": false
+  },
+  {
+   "num": 62,
+   "base": "62-deplane",
+   "name": "비행기 내릴 때, 다 같이 일어나면 더 늦을까?",
+   "series": "역사·통계",
+   "voice": "Daniel",
+   "length": 16.9,
+   "exp": null,
+   "title": "Everyone Stands Up When the Plane Lands. Does It Slow Us Down? #shorts",
+   "rendered": true,
+   "renderedAt": "12-26 14:30",
+   "sizeMB": 28.5,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 63,
+   "base": "63-baggage",
+   "name": "수하물 벨트, 바짝 붙어야 빨리 찾을까?",
+   "series": "경제·사회",
+   "voice": "George",
+   "length": 15.9,
+   "exp": null,
+   "title": "Should You Stand Right at the Baggage Belt? #shorts",
+   "rendered": true,
+   "renderedAt": "12-26 14:12",
+   "sizeMB": 18.6,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 64,
+   "base": "64-snowbus",
+   "name": "눈 오는 날 버스는 왜 꼭 둘이 올까",
+   "series": "기타",
+   "voice": null,
+   "length": 16.05,
+   "exp": null,
+   "title": "눈 오는 날 버스는 왜 꼭 둘이 올까? #shorts",
+   "rendered": false,
+   "renderedAt": null,
+   "sizeMB": null,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
+  },
+  {
+   "num": 65,
+   "base": "65-security",
+   "name": "공항 보안 검색, 한 줄 서기가 더 빠를까",
+   "series": "기타",
+   "voice": null,
+   "length": 17.63,
+   "exp": null,
+   "title": "공항 보안 검색, 한 줄 서기가 더 빠를까? #shorts",
+   "rendered": false,
+   "renderedAt": null,
+   "sizeMB": null,
+   "thumbs": [],
+   "srt": false,
+   "langs": [],
+   "youtube": null,
+   "linked": false
   }
  ],
  "youtube": [
@@ -1348,21 +1420,21 @@
    "id": "PuYUUcb9_yo",
    "title": "He Called 13 Coin Flips in a Row. Genius? #shorts",
    "published": "2026-12-26T00:00:29+00:00",
-   "views": 780,
+   "views": 801,
    "likes": 4
   },
   {
    "id": "V37_Jl4mMo8",
    "title": "This Shop Sold Almost 50 Jackpot Winners. Is It Lucky? #shorts",
    "published": "2026-12-25T00:00:11+00:00",
-   "views": 49,
+   "views": 50,
    "likes": 1
   },
   {
    "id": "6fLpoLi5jJc",
    "title": "Why Do Airlines Board Back to Front? #shorts",
    "published": "2026-12-24T00:00:00+00:00",
-   "views": 1303,
+   "views": 1306,
    "likes": 4
   },
   {
@@ -1390,14 +1462,14 @@
    "id": "hmc6Z5Bey8E",
    "title": "Secret Santa Fails 63% of the Time. Here's Why. #shorts",
    "published": "2026-12-12T00:00:19+00:00",
-   "views": 8,
+   "views": 9,
    "likes": 0
   },
   {
    "id": "Q1zwJhFiuR4",
    "title": "The Most Talented Person Went Broke. Why? #shorts",
    "published": "2026-12-10T00:00:33+00:00",
-   "views": 204,
+   "views": 205,
    "likes": 2
   },
   {
@@ -1418,21 +1490,21 @@
    "id": "n-b82FaFw-w",
    "title": "Everyone Avoids the Crowd. Everyone's Wrong Every Week. #shorts",
    "published": "2026-11-16T00:00:02+00:00",
-   "views": 1174,
+   "views": 1175,
    "likes": 15
   },
   {
    "id": "p2Dtk-wOUHE",
    "title": "Everyone's Fine Being Outnumbered. The Town Splits Anyway. #shorts",
    "published": "2026-11-15T00:11:39+00:00",
-   "views": 1423,
+   "views": 1424,
    "likes": 10
   },
   {
    "id": "2bmz7QRevwc",
    "title": "Praise Them, They Get Worse. Scold Them, They Improve?! #shorts",
    "published": "2026-11-14T00:00:15+00:00",
-   "views": 1494,
+   "views": 1495,
    "likes": 11
   },
   {
@@ -1451,11 +1523,36 @@
   }
  ],
  "site": {
-  "version": "2.3.6",
-  "liveVersion": "2.3.5",
-  "experiments": 92,
+  "version": "2.3.7",
+  "liveVersion": "2.3.7",
+  "experiments": 93,
   "languages": 11,
   "commits": [
+   {
+    "hash": "eb1ee03b7",
+    "date": "2026-12-26T14:52:18+09:00",
+    "msg": "공항 2·3탄 쇼츠 사이트 연결, 한국어 유튜브 자동 고정 댓글(ytko), ver. 2.3.7"
+   },
+   {
+    "hash": "4ab70dc66",
+    "date": "2026-12-26T14:36:22+09:00",
+    "msg": "4차 1월 편 대본·표지(64 눈 오는 날 버스, 65 공항 보안 검색)"
+   },
+   {
+    "hash": "d32cf6650",
+    "date": "2026-12-26T14:34:14+09:00",
+    "msg": "공항 시리즈 2·3탄 실험 추가(비행기 내리기 deplane, 수하물 벨트 baggage, 11개 언어 AI 번역), 예약 옮긴 쇼츠 연결 날짜, 3·4차 쇼츠 대본·표지, ver. 2.3.6"
+   },
+   {
+    "hash": "1fe5cc669",
+    "date": "2026-12-26T14:07:50+09:00",
+    "msg": "notes: 유튜브 한국어 시험 3편 예약 기록"
+   },
+   {
+    "hash": "52f258201",
+    "date": "2026-12-26T14:06:28+09:00",
+    "msg": "결정: 한국어 쇼츠·릴스 우선, 1월 새 편 5편·약한 5편 2월로·설 시리즈 일정"
+   },
    {
     "hash": "1c838dd74",
     "date": "2026-12-26T13:54:36+09:00",
@@ -1490,37 +1587,12 @@
     "hash": "4cbe29565",
     "date": "2026-12-26T09:06:08+09:00",
     "msg": "[자동] 유튜브 34(coingenius, PuYUUcb9_yo) 고정 댓글 완료"
-   },
-   {
-    "hash": "f204ec4cd",
-    "date": "2026-12-25T20:08:21+09:00",
-    "msg": "[자동] 인스타 릴스 34(coingenius) 고정 댓글 완료"
-   },
-   {
-    "hash": "b940c1089",
-    "date": "2026-12-25T09:41:35+09:00",
-    "msg": "아침 보고 개선(12/25): Cloudflare 빈 자료 다시 묻기·일본 방문 0 오표시·할 일 날짜 정리"
-   },
-   {
-    "hash": "33c8a7f8e",
-    "date": "2026-12-25T09:06:04+09:00",
-    "msg": "[자동] 유튜브 33(luckyshop, V37_Jl4mMo8) 고정 댓글 완료"
-   },
-   {
-    "hash": "0d590549e",
-    "date": "2026-12-24T20:08:38+09:00",
-    "msg": "[자동] 인스타 릴스 33(luckyshop) 고정 댓글 완료"
-   },
-   {
-    "hash": "b86d64656",
-    "date": "2026-12-24T09:41:48+09:00",
-    "msg": "아침 보고 개선(12/24): 새 영상 제목 빈칸·채널 전체 조회·Cloudflare 표본값·애드센스 상태·할 일 정리"
    }
   ],
-  "commitCount": 485
+  "commitCount": 490
  },
  "eleven": {
-  "used": 731,
+  "used": 1681,
   "limit": 30965,
   "tier": "starter",
   "reset": "2027-01-25"
