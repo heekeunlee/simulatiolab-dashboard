@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 08:57",
+ "generated": "2026-12-26 09:57",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -180,8 +180,8 @@
     "en",
     "ko"
    ],
-   "youtube": "QcfjqGzFvSk",
-   "linked": true,
+   "youtube": null,
+   "linked": false,
    "thumb": "thumbs/08-inspection.jpg"
   },
   {
@@ -805,8 +805,8 @@
    "langs": [
     "en"
    ],
-   "youtube": null,
-   "linked": false
+   "youtube": "PuYUUcb9_yo",
+   "linked": true
   },
   {
    "num": 35,
@@ -1345,6 +1345,13 @@
  ],
  "youtube": [
   {
+   "id": "PuYUUcb9_yo",
+   "title": "He Called 13 Coin Flips in a Row. Genius? #shorts",
+   "published": "2026-12-26T00:00:29+00:00",
+   "views": 52,
+   "likes": 0
+  },
+  {
    "id": "V37_Jl4mMo8",
    "title": "This Shop Sold Almost 50 Jackpot Winners. Is It Lucky? #shorts",
    "published": "2026-12-25T00:00:11+00:00",
@@ -1441,13 +1448,6 @@
    "published": "2026-11-11T23:59:32+00:00",
    "views": 55,
    "likes": 2
-  },
-  {
-   "id": "QcfjqGzFvSk",
-   "title": "A Bus Comes Every 10 Minutes. How Long Do You Wait? #shorts",
-   "published": "2026-11-11T00:00:33+00:00",
-   "views": 220,
-   "likes": 5
   }
  ],
  "site": {
@@ -1456,6 +1456,16 @@
   "experiments": 90,
   "languages": 11,
   "commits": [
+   {
+    "hash": "e02758385",
+    "date": "2026-12-26T09:41:42+09:00",
+    "msg": "아침 보고 개선(12/26): Cloudflare 표본값 나라 오판 막기·일본 28일 값·수익화 조건 문구·쇼츠 첫 문장 비교"
+   },
+   {
+    "hash": "4cbe29565",
+    "date": "2026-12-26T09:06:08+09:00",
+    "msg": "[자동] 유튜브 34(coingenius, PuYUUcb9_yo) 고정 댓글 완료"
+   },
    {
     "hash": "f204ec4cd",
     "date": "2026-12-25T20:08:21+09:00",
@@ -1505,19 +1515,9 @@
     "hash": "cdf8e8336",
     "date": "2026-12-23T14:25:25+09:00",
     "msg": "3차 쇼츠 12편(50~61) 사이트 연결(공개일부터 표시)·자동 고정 댓글 일정 추가, ver. 2.3.5"
-   },
-   {
-    "hash": "e1150f380",
-    "date": "2026-12-23T12:44:50+09:00",
-    "msg": "notes: 3차 묶음 12편 v3 완성"
-   },
-   {
-    "hash": "e98c25355",
-    "date": "2026-12-23T12:10:55+09:00",
-    "msg": "notes: v3 본보기·지시 추가"
    }
   ],
-  "commitCount": 478
+  "commitCount": 480
  },
  "eleven": {
   "used": 0,
