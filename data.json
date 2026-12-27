@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 19:25",
+ "generated": "2026-12-27 20:26",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1474,21 +1474,21 @@
    "id": "f6F5v1s-pfE",
    "title": "비행기 뒷줄부터 태우면 오히려 더 느리다? ✈️ #shorts",
    "published": "2026-12-27T10:00:35+00:00",
-   "views": 267,
-   "likes": 3
+   "views": 918,
+   "likes": 4
   },
   {
    "id": "T9yWcifikuU",
    "title": "Zombies Break Out. Where Do You Run? #shorts",
    "published": "2026-12-27T00:00:39+00:00",
-   "views": 1108,
+   "views": 1127,
    "likes": 4
   },
   {
    "id": "PuYUUcb9_yo",
    "title": "He Called 13 Coin Flips in a Row. Genius? #shorts",
    "published": "2026-12-26T00:00:29+00:00",
-   "views": 947,
+   "views": 958,
    "likes": 5
   },
   {
@@ -1583,6 +1583,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "7b0a3c794",
+    "date": "2026-12-27T20:08:28+09:00",
+    "msg": "[자동] 인스타 릴스 36(rpsworld) 고정 댓글 완료"
+   },
+   {
     "hash": "11d9b8050",
     "date": "2026-12-27T19:09:32+09:00",
     "msg": "[자동] 유튜브 한국어 32(boarding, f6F5v1s-pfE) 고정 댓글 완료"
@@ -1636,14 +1641,9 @@
     "hash": "e4bae1462",
     "date": "2026-12-26T16:45:57+09:00",
     "msg": "쇼츠 66~68 완성 기록"
-   },
-   {
-    "hash": "e2e370191",
-    "date": "2026-12-26T16:44:13+09:00",
-    "msg": "1월 새 실험 3개: 헬스장(gym)·지하철 문 앞(subway)·회식비 n분의 1(dutch), 11개 언어, 쇼츠 66~68 대본·표지, ver. 2.3.8"
    }
   ],
-  "commitCount": 508
+  "commitCount": 509
  },
  "eleven": {
   "used": 3106,
