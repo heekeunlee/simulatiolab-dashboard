@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 18:48",
+ "generated": "2026-12-28 19:48",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1471,10 +1471,17 @@
  ],
  "youtube": [
   {
+   "id": "ssjitrLH2TQ",
+   "title": "고르기 전에 몇 명을 만나 봐야 할까? 수학의 답은 37% #shorts",
+   "published": "2026-12-28T10:00:01+00:00",
+   "views": 12,
+   "likes": 0
+  },
+  {
    "id": "M-fK8nMZfV8",
    "title": "Rock Beats Scissors Beats Paper Beats Rock. Who Survives? #shorts",
    "published": "2026-12-28T00:00:23+00:00",
-   "views": 1092,
+   "views": 1100,
    "likes": 3
   },
   {
@@ -1567,13 +1574,6 @@
    "published": "2026-11-16T00:00:02+00:00",
    "views": 1176,
    "likes": 15
-  },
-  {
-   "id": "p2Dtk-wOUHE",
-   "title": "Everyone's Fine Being Outnumbered. The Town Splits Anyway. #shorts",
-   "published": "2026-11-15T00:11:39+00:00",
-   "views": 1424,
-   "likes": 10
   }
  ],
  "site": {
@@ -1582,6 +1582,11 @@
   "experiments": 95,
   "languages": 11,
   "commits": [
+   {
+    "hash": "4fd408ccf",
+    "date": "2026-12-28T19:09:16+09:00",
+    "msg": "[자동] 유튜브 한국어 9(secretary, ssjitrLH2TQ) 고정 댓글 완료"
+   },
    {
     "hash": "aad9bb70f",
     "date": "2026-12-28T10:10:00+09:00",
@@ -1636,14 +1641,9 @@
     "hash": "5fab179fb",
     "date": "2026-12-27T09:20:55+09:00",
     "msg": "아침 보고 메일 개선: HTML 메일, 할 일·질문 맨 위, 중복 제거, 매일 메일 점검표(mail-review.md)"
-   },
-   {
-    "hash": "2f69de667",
-    "date": "2026-12-27T09:16:13+09:00",
-    "msg": "고정 댓글에 구독·팔로우 이유 한 줄, 네이버 5~12편 이틀 간격(12/27~1/10), 보고 품질 규칙(확인 불가·수익화 어림·밀린 일 묶기·질문 한 곳)·매일 품질 점검·주간 스레드 성과"
    }
   ],
-  "commitCount": 513
+  "commitCount": 514
  },
  "eleven": {
   "used": 3106,
