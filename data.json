@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 19:48",
+ "generated": "2026-12-28 20:48",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1481,8 +1481,8 @@
    "id": "M-fK8nMZfV8",
    "title": "Rock Beats Scissors Beats Paper Beats Rock. Who Survives? #shorts",
    "published": "2026-12-28T00:00:23+00:00",
-   "views": 1100,
-   "likes": 3
+   "views": 1104,
+   "likes": 2
   },
   {
    "id": "f6F5v1s-pfE",
@@ -1583,6 +1583,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "79b04d8fe",
+    "date": "2026-12-28T20:08:36+09:00",
+    "msg": "[자동] 인스타 릴스 37(stickers) 고정 댓글 완료"
+   },
+   {
     "hash": "4fd408ccf",
     "date": "2026-12-28T19:09:16+09:00",
     "msg": "[자동] 유튜브 한국어 9(secretary, ssjitrLH2TQ) 고정 댓글 완료"
@@ -1636,14 +1641,9 @@
     "hash": "c1e51c141",
     "date": "2026-12-27T09:43:03+09:00",
     "msg": "보고 개선(12/27 자동): 한국어 유튜브 시험을 영어판 같은 시간 조회와 비교, 수익화 문구 충돌 정리, 답한 질문 다시 묻지 않기, 메일 서명 모양, 할 일·목표·순서 제안 기록"
-   },
-   {
-    "hash": "5fab179fb",
-    "date": "2026-12-27T09:20:55+09:00",
-    "msg": "아침 보고 메일 개선: HTML 메일, 할 일·질문 맨 위, 중복 제거, 매일 메일 점검표(mail-review.md)"
    }
   ],
-  "commitCount": 514
+  "commitCount": 515
  },
  "eleven": {
   "used": 3106,
