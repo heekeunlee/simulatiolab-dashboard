@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 12:52",
+ "generated": "2026-12-29 13:53",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1469,6 +1469,26 @@
    "linked": false
   },
   {
+   "num": 69,
+   "base": "69-aijobs",
+   "name": "AI가 신입 일을 맡으면 몇 년 뒤 생기는 일",
+   "series": "기타",
+   "voice": null,
+   "length": 15.22,
+   "exp": null,
+   "title": "AI가 신입 일을 맡으면, 몇 년 뒤 생기는 일 #shorts",
+   "rendered": false,
+   "renderedAt": null,
+   "sizeMB": null,
+   "thumbs": [],
+   "srt": false,
+   "langs": [
+    "ko"
+   ],
+   "youtube": null,
+   "linked": false
+  },
+  {
    "num": 70,
    "base": "70-apartment",
    "name": "옆 동네 집값이 오르면 우리 동네도 오를까",
@@ -1487,6 +1507,46 @@
    ],
    "youtube": "f6F5v1s-pfE",
    "linked": false
+  },
+  {
+   "num": 71,
+   "base": "71-dla",
+   "name": "닿으면 붙기만 해도 나뭇가지가 되는 이유",
+   "series": "기타",
+   "voice": null,
+   "length": 16.9,
+   "exp": null,
+   "title": "닿으면 붙기만 해도 나뭇가지가 되는 이유 #shorts",
+   "rendered": false,
+   "renderedAt": null,
+   "sizeMB": null,
+   "thumbs": [],
+   "srt": false,
+   "langs": [
+    "ko"
+   ],
+   "youtube": "f6F5v1s-pfE",
+   "linked": false
+  },
+  {
+   "num": 72,
+   "base": "72-depopulation",
+   "name": "옆 마을 학교가 닫히면 할머니 마을은?",
+   "series": "기타",
+   "voice": null,
+   "length": null,
+   "exp": null,
+   "title": "옆 마을 학교가 닫히면, 할머니 마을은? #shorts",
+   "rendered": false,
+   "renderedAt": null,
+   "sizeMB": null,
+   "thumbs": [],
+   "srt": false,
+   "langs": [
+    "ko"
+   ],
+   "youtube": "f6F5v1s-pfE",
+   "linked": false
   }
  ],
  "youtube": [
@@ -1494,14 +1554,14 @@
    "id": "BtIeDgqV9Gk",
    "title": "100 Stickers. How Many Packs to Fill the Album? #shorts",
    "published": "2026-12-29T00:00:10+00:00",
-   "views": 698,
+   "views": 837,
    "likes": 3
   },
   {
    "id": "ssjitrLH2TQ",
    "title": "고르기 전에 몇 명을 만나 봐야 할까? 수학의 답은 37% #shorts",
    "published": "2026-12-28T10:00:01+00:00",
-   "views": 954,
+   "views": 964,
    "likes": 1
   },
   {
@@ -1597,11 +1657,26 @@
   }
  ],
  "site": {
-  "version": "2.3.8",
-  "liveVersion": "2.3.8",
+  "version": "2.3.9",
+  "liveVersion": "2.3.9",
   "experiments": 95,
   "languages": 11,
   "commits": [
+   {
+    "hash": "b073c1c74",
+    "date": "2026-12-29T13:38:02+09:00",
+    "msg": "영상미 시험 4편 예약: 유튜브 한국어 1/4~1/7 19:00 + 릴스 20:00, 원래 릴스 4편 1/24~1/27로 이동, 사이트 영상 연결(ver 2.3.9)"
+   },
+   {
+    "hash": "ce00cbf7c",
+    "date": "2026-12-29T13:14:22+09:00",
+    "msg": "69 aijobs 끝 문장: 채용 고민하는 팀장 친구에게 보내 주세요"
+   },
+   {
+    "hash": "e7144b847",
+    "date": "2026-12-29T13:03:57+09:00",
+    "msg": "영상미 시험 쇼츠 4편(69 aijobs·70 apartment·71 dla·72 depopulation) 대본·자막·썸네일"
+   },
    {
     "hash": "1ccb6829a",
     "date": "2026-12-29T12:31:46+09:00",
@@ -1646,24 +1721,9 @@
     "hash": "4121e5275",
     "date": "2026-12-28T09:42:25+09:00",
     "msg": "보고 개선(12/28 자동): 릴스 전체 순위·첫날 값, 한국어 유튜브 예약 끝 날짜, 일본 알림·자동 작업 약속 규칙, 할 일·릴스 점검·목표 기록"
-   },
-   {
-    "hash": "0287b533d",
-    "date": "2026-12-28T09:06:09+09:00",
-    "msg": "[자동] 유튜브 36(rpsworld, M-fK8nMZfV8) 고정 댓글 완료"
-   },
-   {
-    "hash": "7b0a3c794",
-    "date": "2026-12-27T20:08:28+09:00",
-    "msg": "[자동] 인스타 릴스 36(rpsworld) 고정 댓글 완료"
-   },
-   {
-    "hash": "11d9b8050",
-    "date": "2026-12-27T19:09:32+09:00",
-    "msg": "[자동] 유튜브 한국어 32(boarding, f6F5v1s-pfE) 고정 댓글 완료"
    }
   ],
-  "commitCount": 519
+  "commitCount": 522
  },
  "eleven": {
   "used": 3106,
