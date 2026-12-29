@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 18:56",
+ "generated": "2026-12-29 19:56",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1551,11 +1551,18 @@
  ],
  "youtube": [
   {
+   "id": "y6PuYstynbk",
+   "title": "내려가려는데 왜 꼭 올라가는 엘리베이터가 올까? 🛗 #shorts",
+   "published": "2026-12-29T10:00:05+00:00",
+   "views": 354,
+   "likes": 4
+  },
+  {
    "id": "BtIeDgqV9Gk",
    "title": "100 Stickers. How Many Packs to Fill the Album? #shorts",
    "published": "2026-12-29T00:00:10+00:00",
-   "views": 842,
-   "likes": 3
+   "views": 844,
+   "likes": 4
   },
   {
    "id": "ssjitrLH2TQ",
@@ -1568,7 +1575,7 @@
    "id": "M-fK8nMZfV8",
    "title": "Rock Beats Scissors Beats Paper Beats Rock. Who Survives? #shorts",
    "published": "2026-12-28T00:00:23+00:00",
-   "views": 1236,
+   "views": 1238,
    "likes": 2
   },
   {
@@ -1647,13 +1654,6 @@
    "published": "2026-11-18T00:00:00+00:00",
    "views": 740,
    "likes": 6
-  },
-  {
-   "id": "LawCvY_kLJg",
-   "title": "Cutting in Line Saves Time. Why Doesn't Everyone Cut? #shorts",
-   "published": "2026-11-17T00:00:38+00:00",
-   "views": 1404,
-   "likes": 7
   }
  ],
  "site": {
@@ -1662,6 +1662,11 @@
   "experiments": 95,
   "languages": 11,
   "commits": [
+   {
+    "hash": "1c2ff44de",
+    "date": "2026-12-29T19:09:21+09:00",
+    "msg": "[자동] 유튜브 한국어 31(elevator, y6PuYstynbk) 고정 댓글 완료"
+   },
    {
     "hash": "d9823adcc",
     "date": "2026-12-29T14:58:28+09:00",
@@ -1716,14 +1721,9 @@
     "hash": "aad9bb70f",
     "date": "2026-12-28T10:10:00+09:00",
     "msg": "주간 예약 순서 조정 12/28: 변경 없음(이유 기록), 제안 1건 검토"
-   },
-   {
-    "hash": "be5d92d79",
-    "date": "2026-12-28T10:08:51+09:00",
-    "msg": "주간 숏폼 분석 12/28: 급상승 10편, 우리 릴스 평균 재생 비교, 다음 제작 지시, 스레드 주간 성과"
    }
   ],
-  "commitCount": 523
+  "commitCount": 524
  },
  "eleven": {
   "used": 3106,
