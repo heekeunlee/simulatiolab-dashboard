@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 11:52",
+ "generated": "2026-12-29 12:52",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1467,6 +1467,26 @@
    "langs": [],
    "youtube": null,
    "linked": false
+  },
+  {
+   "num": 70,
+   "base": "70-apartment",
+   "name": "옆 동네 집값이 오르면 우리 동네도 오를까",
+   "series": "기타",
+   "voice": null,
+   "length": null,
+   "exp": null,
+   "title": "옆 동네 집값이 오르면, 우리 동네도 오를까? #shorts",
+   "rendered": false,
+   "renderedAt": null,
+   "sizeMB": null,
+   "thumbs": [],
+   "srt": false,
+   "langs": [
+    "ko"
+   ],
+   "youtube": "f6F5v1s-pfE",
+   "linked": false
   }
  ],
  "youtube": [
@@ -1475,7 +1495,7 @@
    "title": "100 Stickers. How Many Packs to Fill the Album? #shorts",
    "published": "2026-12-29T00:00:10+00:00",
    "views": 698,
-   "likes": 4
+   "likes": 3
   },
   {
    "id": "ssjitrLH2TQ",
@@ -1583,6 +1603,16 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "1ccb6829a",
+    "date": "2026-12-29T12:31:46+09:00",
+    "msg": "숏폼 전략 v5: 영상미 두 스타일(12개 모두·틸트 시프트) 시험 4편 1/4~1/7, 1/9 판정"
+   },
+   {
+    "hash": "20870a2ad",
+    "date": "2026-12-29T12:09:34+09:00",
+    "msg": "기록: 3D 스타일 샘플 저장소"
+   },
+   {
     "hash": "d6d3e9ade",
     "date": "2026-12-29T09:42:16+09:00",
     "msg": "보고 개선(12/29 자동): 48시간 1만 판단 근거, 구독 도달 어림 기준, 스레드·스토리 예약 끝 날짜, 메일 작은 제목, 할 일 정리"
@@ -1631,19 +1661,9 @@
     "hash": "11d9b8050",
     "date": "2026-12-27T19:09:32+09:00",
     "msg": "[자동] 유튜브 한국어 32(boarding, f6F5v1s-pfE) 고정 댓글 완료"
-   },
-   {
-    "hash": "283e45a5a",
-    "date": "2026-12-27T11:08:53+09:00",
-    "msg": "할 일: 외부 소개 새 날짜, 블로그 13~15편 1/12부터 이틀 간격"
-   },
-   {
-    "hash": "70fd5c420",
-    "date": "2026-12-27T10:45:49+09:00",
-    "msg": "기록: 테스트 메일, 구독 문구 언어"
    }
   ],
-  "commitCount": 517
+  "commitCount": 519
  },
  "eleven": {
   "used": 3106,
