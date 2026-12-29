@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 08:51",
+ "generated": "2026-12-29 09:51",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -865,8 +865,8 @@
    "langs": [
     "en"
    ],
-   "youtube": null,
-   "linked": false
+   "youtube": "BtIeDgqV9Gk",
+   "linked": true
   },
   {
    "num": 38,
@@ -1471,6 +1471,13 @@
  ],
  "youtube": [
   {
+   "id": "BtIeDgqV9Gk",
+   "title": "100 Stickers. How Many Packs to Fill the Album? #shorts",
+   "published": "2026-12-29T00:00:10+00:00",
+   "views": 0,
+   "likes": 0
+  },
+  {
    "id": "ssjitrLH2TQ",
    "title": "고르기 전에 몇 명을 만나 봐야 할까? 수학의 답은 37% #shorts",
    "published": "2026-12-28T10:00:01+00:00",
@@ -1567,13 +1574,6 @@
    "published": "2026-11-17T00:00:38+00:00",
    "views": 1404,
    "likes": 7
-  },
-  {
-   "id": "n-b82FaFw-w",
-   "title": "Everyone Avoids the Crowd. Everyone's Wrong Every Week. #shorts",
-   "published": "2026-11-16T00:00:02+00:00",
-   "views": 1177,
-   "likes": 15
   }
  ],
  "site": {
@@ -1582,6 +1582,16 @@
   "experiments": 95,
   "languages": 11,
   "commits": [
+   {
+    "hash": "d6d3e9ade",
+    "date": "2026-12-29T09:42:16+09:00",
+    "msg": "보고 개선(12/29 자동): 48시간 1만 판단 근거, 구독 도달 어림 기준, 스레드·스토리 예약 끝 날짜, 메일 작은 제목, 할 일 정리"
+   },
+   {
+    "hash": "dd95c66ab",
+    "date": "2026-12-29T09:06:04+09:00",
+    "msg": "[자동] 유튜브 37(stickers, BtIeDgqV9Gk) 고정 댓글 완료"
+   },
    {
     "hash": "79b04d8fe",
     "date": "2026-12-28T20:08:36+09:00",
@@ -1631,19 +1641,9 @@
     "hash": "70fd5c420",
     "date": "2026-12-27T10:45:49+09:00",
     "msg": "기록: 테스트 메일, 구독 문구 언어"
-   },
-   {
-    "hash": "3d9571269",
-    "date": "2026-12-27T10:45:40+09:00",
-    "msg": "영어 유튜브 고정 댓글 26개의 구독 문구를 영어로 (한국어 문구는 19시 한국어판 5개만)"
-   },
-   {
-    "hash": "c1e51c141",
-    "date": "2026-12-27T09:43:03+09:00",
-    "msg": "보고 개선(12/27 자동): 한국어 유튜브 시험을 영어판 같은 시간 조회와 비교, 수익화 문구 충돌 정리, 답한 질문 다시 묻지 않기, 메일 서명 모양, 할 일·목표·순서 제안 기록"
    }
   ],
-  "commitCount": 515
+  "commitCount": 517
  },
  "eleven": {
   "used": 3106,
