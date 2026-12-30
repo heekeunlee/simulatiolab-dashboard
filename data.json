@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 08:59",
+ "generated": "2026-12-30 09:59",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -669,8 +669,8 @@
    "langs": [
     "en"
    ],
-   "youtube": "CkFnlk4zI80",
-   "linked": true
+   "youtube": null,
+   "linked": false
   },
   {
    "num": 28,
@@ -885,8 +885,8 @@
    "langs": [
     "en"
    ],
-   "youtube": null,
-   "linked": false
+   "youtube": "GiBXdtKvLog",
+   "linked": true
   },
   {
    "num": 39,
@@ -1551,6 +1551,13 @@
  ],
  "youtube": [
   {
+   "id": "GiBXdtKvLog",
+   "title": "Why Is Your Boss So Bad at Their Job? #shorts",
+   "published": "2026-12-30T00:00:26+00:00",
+   "views": 9,
+   "likes": 0
+  },
+  {
    "id": "y6PuYstynbk",
    "title": "내려가려는데 왜 꼭 올라가는 엘리베이터가 올까? 🛗 #shorts",
    "published": "2026-12-29T10:00:05+00:00",
@@ -1568,7 +1575,7 @@
    "id": "ssjitrLH2TQ",
    "title": "고르기 전에 몇 명을 만나 봐야 할까? 수학의 답은 37% #shorts",
    "published": "2026-12-28T10:00:01+00:00",
-   "views": 1022,
+   "views": 1029,
    "likes": 1
   },
   {
@@ -1647,13 +1654,6 @@
    "published": "2026-12-10T00:00:33+00:00",
    "views": 212,
    "likes": 2
-  },
-  {
-   "id": "CkFnlk4zI80",
-   "title": "One Bus Runs 2 Seconds Late. 6 Hours Later, This. #shorts",
-   "published": "2026-11-18T00:00:00+00:00",
-   "views": 740,
-   "likes": 6
   }
  ],
  "site": {
@@ -1662,6 +1662,16 @@
   "experiments": 95,
   "languages": 11,
   "commits": [
+   {
+    "hash": "3d61e5f56",
+    "date": "2026-12-30T09:42:37+09:00",
+    "msg": "보고 개선(12/30 자동): 네이버 클립 영상 위치 자동 안내, 예약 빈 날 표시, 탑승 48시간 조회 바로잡음, 급감 나열 줄임, 할 일 정리"
+   },
+   {
+    "hash": "767ea86e2",
+    "date": "2026-12-30T09:06:10+09:00",
+    "msg": "[자동] 유튜브 38(peter, GiBXdtKvLog) 고정 댓글 완료"
+   },
    {
     "hash": "1ecfd10c3",
     "date": "2026-12-29T20:08:23+09:00",
@@ -1711,19 +1721,9 @@
     "hash": "dd95c66ab",
     "date": "2026-12-29T09:06:04+09:00",
     "msg": "[자동] 유튜브 37(stickers, BtIeDgqV9Gk) 고정 댓글 완료"
-   },
-   {
-    "hash": "79b04d8fe",
-    "date": "2026-12-28T20:08:36+09:00",
-    "msg": "[자동] 인스타 릴스 37(stickers) 고정 댓글 완료"
-   },
-   {
-    "hash": "4fd408ccf",
-    "date": "2026-12-28T19:09:16+09:00",
-    "msg": "[자동] 유튜브 한국어 9(secretary, ssjitrLH2TQ) 고정 댓글 완료"
    }
   ],
-  "commitCount": 525
+  "commitCount": 527
  },
  "eleven": {
   "used": 3106,
