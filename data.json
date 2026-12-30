@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 19:09",
+ "generated": "2026-12-30 20:09",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1554,8 +1554,8 @@
    "id": "GiBXdtKvLog",
    "title": "Why Is Your Boss So Bad at Their Job? #shorts",
    "published": "2026-12-30T00:00:26+00:00",
-   "views": 60,
-   "likes": 0
+   "views": 62,
+   "likes": 1
   },
   {
    "id": "y6PuYstynbk",
@@ -1575,7 +1575,7 @@
    "id": "ssjitrLH2TQ",
    "title": "고르기 전에 몇 명을 만나 봐야 할까? 수학의 답은 37% #shorts",
    "published": "2026-12-28T10:00:01+00:00",
-   "views": 1035,
+   "views": 1046,
    "likes": 1
   },
   {
@@ -1589,7 +1589,7 @@
    "id": "f6F5v1s-pfE",
    "title": "비행기 뒷줄부터 태우면 오히려 더 느리다? ✈️ #shorts",
    "published": "2026-12-27T10:00:35+00:00",
-   "views": 1275,
+   "views": 1281,
    "likes": 2
   },
   {
@@ -1663,6 +1663,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "56c182226",
+    "date": "2026-12-30T20:08:43+09:00",
+    "msg": "[자동] 인스타 릴스 62(deplane) 고정 댓글 완료"
+   },
+   {
     "hash": "3d61e5f56",
     "date": "2026-12-30T09:42:37+09:00",
     "msg": "보고 개선(12/30 자동): 네이버 클립 영상 위치 자동 안내, 예약 빈 날 표시, 탑승 48시간 조회 바로잡음, 급감 나열 줄임, 할 일 정리"
@@ -1716,14 +1721,9 @@
     "hash": "d6d3e9ade",
     "date": "2026-12-29T09:42:16+09:00",
     "msg": "보고 개선(12/29 자동): 48시간 1만 판단 근거, 구독 도달 어림 기준, 스레드·스토리 예약 끝 날짜, 메일 작은 제목, 할 일 정리"
-   },
-   {
-    "hash": "dd95c66ab",
-    "date": "2026-12-29T09:06:04+09:00",
-    "msg": "[자동] 유튜브 37(stickers, BtIeDgqV9Gk) 고정 댓글 완료"
    }
   ],
-  "commitCount": 527
+  "commitCount": 528
  },
  "eleven": {
   "used": 3106,
