@@ -26,7 +26,7 @@
   "US",
   "VN"
  ],
- "yt": 33148,
+ "yt": 33512,
  "ig": 129252,
  "igAsOf": "2026-12-30",
  "langs": {
@@ -44,11 +44,11 @@
  },
  "langsDays": 30,
  "nCountries": 25,
- "views": 162400,
- "updated": "2026-12-31 01:10",
+ "views": 162764,
+ "updated": "2026-12-31 03:11",
  "base": {
   "date": "2026-12-31",
   "views": 162400
  },
- "todayViews": 0
+ "todayViews": 364
 }
