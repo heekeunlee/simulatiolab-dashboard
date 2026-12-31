@@ -30,7 +30,7 @@
  "ig": 137272,
  "igAsOf": "2026-12-31",
  "langs": {
-  "ko": 740,
+  "ko": 730,
   "en": 140,
   "es": 0,
   "fr": 0,
@@ -45,10 +45,10 @@
  "langsDays": 30,
  "nCountries": 25,
  "views": 170799,
- "updated": "2026-12-31 20:31",
+ "updated": "2027-01-01 00:32",
  "base": {
-  "date": "2026-12-31",
-  "views": 162400
+  "date": "2027-01-01",
+  "views": 170799
  },
- "todayViews": 8399
+ "todayViews": 0
 }
