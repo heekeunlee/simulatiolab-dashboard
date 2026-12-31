@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 19:31",
+ "generated": "2026-12-31 20:31",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1554,8 +1554,8 @@
    "id": "B9lHNLCnyh8",
    "title": "비행기에서 내릴 때, 다 같이 일어나면 더 늦을까? ✈️ 탑승 편 2탄 #shorts",
    "published": "2026-12-31T10:00:38+00:00",
-   "views": 227,
-   "likes": 0
+   "views": 642,
+   "likes": 1
   },
   {
    "id": "GiBXdtKvLog",
@@ -1663,6 +1663,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "380d41aad",
+    "date": "2026-12-31T20:08:34+09:00",
+    "msg": "[자동] 인스타 릴스 40(ovation) 고정 댓글 완료"
+   },
+   {
     "hash": "590b954f5",
     "date": "2026-12-31T19:09:08+09:00",
     "msg": "[자동] 유튜브 한국어 62(deplane, B9lHNLCnyh8) 고정 댓글 완료"
@@ -1716,14 +1721,9 @@
     "hash": "1ccb6829a",
     "date": "2026-12-29T12:31:46+09:00",
     "msg": "숏폼 전략 v5: 영상미 두 스타일(12개 모두·틸트 시프트) 시험 4편 1/4~1/7, 1/9 판정"
-   },
-   {
-    "hash": "20870a2ad",
-    "date": "2026-12-29T12:09:34+09:00",
-    "msg": "기록: 3D 스타일 샘플 저장소"
    }
   ],
-  "commitCount": 529
+  "commitCount": 530
  },
  "eleven": {
   "used": 3106,
