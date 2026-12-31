@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 18:30",
+ "generated": "2026-12-31 19:31",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1551,6 +1551,13 @@
  ],
  "youtube": [
   {
+   "id": "B9lHNLCnyh8",
+   "title": "비행기에서 내릴 때, 다 같이 일어나면 더 늦을까? ✈️ 탑승 편 2탄 #shorts",
+   "published": "2026-12-31T10:00:38+00:00",
+   "views": 227,
+   "likes": 0
+  },
+  {
    "id": "GiBXdtKvLog",
    "title": "Why Is Your Boss So Bad at Their Job? #shorts",
    "published": "2026-12-30T00:00:26+00:00",
@@ -1647,13 +1654,6 @@
    "published": "2026-12-12T00:00:19+00:00",
    "views": 20,
    "likes": 0
-  },
-  {
-   "id": "Q1zwJhFiuR4",
-   "title": "The Most Talented Person Went Broke. Why? #shorts",
-   "published": "2026-12-10T00:00:33+00:00",
-   "views": 212,
-   "likes": 2
   }
  ],
  "site": {
@@ -1662,6 +1662,11 @@
   "experiments": 95,
   "languages": 11,
   "commits": [
+   {
+    "hash": "590b954f5",
+    "date": "2026-12-31T19:09:08+09:00",
+    "msg": "[자동] 유튜브 한국어 62(deplane, B9lHNLCnyh8) 고정 댓글 완료"
+   },
    {
     "hash": "56c182226",
     "date": "2026-12-30T20:08:43+09:00",
@@ -1716,14 +1721,9 @@
     "hash": "20870a2ad",
     "date": "2026-12-29T12:09:34+09:00",
     "msg": "기록: 3D 스타일 샘플 저장소"
-   },
-   {
-    "hash": "d6d3e9ade",
-    "date": "2026-12-29T09:42:16+09:00",
-    "msg": "보고 개선(12/29 자동): 48시간 1만 판단 근거, 구독 도달 어림 기준, 스레드·스토리 예약 끝 날짜, 메일 작은 제목, 할 일 정리"
    }
   ],
-  "commitCount": 528
+  "commitCount": 529
  },
  "eleven": {
   "used": 3106,
