@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 08:34",
+ "generated": "2027-01-01 09:34",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -689,8 +689,8 @@
    "langs": [
     "en"
    ],
-   "youtube": "hmc6Z5Bey8E",
-   "linked": true
+   "youtube": null,
+   "linked": false
   },
   {
    "num": 29,
@@ -925,8 +925,8 @@
    "langs": [
     "en"
    ],
-   "youtube": null,
-   "linked": false
+   "youtube": "pKu8b3FnxqY",
+   "linked": true
   },
   {
    "num": 41,
@@ -1551,10 +1551,17 @@
  ],
  "youtube": [
   {
+   "id": "pKu8b3FnxqY",
+   "title": "The Show Was Just OK. So Why Is Everyone Standing? #shorts",
+   "published": "2027-01-01T00:00:08+00:00",
+   "views": 18,
+   "likes": 0
+  },
+  {
    "id": "B9lHNLCnyh8",
    "title": "비행기에서 내릴 때, 다 같이 일어나면 더 늦을까? ✈️ 탑승 편 2탄 #shorts",
    "published": "2026-12-31T10:00:38+00:00",
-   "views": 1230,
+   "views": 1277,
    "likes": 3
   },
   {
@@ -1582,7 +1589,7 @@
    "id": "ssjitrLH2TQ",
    "title": "고르기 전에 몇 명을 만나 봐야 할까? 수학의 답은 37% #shorts",
    "published": "2026-12-28T10:00:01+00:00",
-   "views": 1051,
+   "views": 1052,
    "likes": 1
   },
   {
@@ -1647,13 +1654,6 @@
    "published": "2026-12-21T00:00:25+00:00",
    "views": 132,
    "likes": 1
-  },
-  {
-   "id": "hmc6Z5Bey8E",
-   "title": "Secret Santa Fails 63% of the Time. Here's Why. #shorts",
-   "published": "2026-12-12T00:00:19+00:00",
-   "views": 20,
-   "likes": 0
   }
  ],
  "site": {
@@ -1662,6 +1662,11 @@
   "experiments": 95,
   "languages": 11,
   "commits": [
+   {
+    "hash": "16abdb853",
+    "date": "2027-01-01T09:06:11+09:00",
+    "msg": "[자동] 유튜브 40(ovation, pKu8b3FnxqY) 고정 댓글 완료"
+   },
    {
     "hash": "380d41aad",
     "date": "2026-12-31T20:08:34+09:00",
@@ -1716,14 +1721,9 @@
     "hash": "e7144b847",
     "date": "2026-12-29T13:03:57+09:00",
     "msg": "영상미 시험 쇼츠 4편(69 aijobs·70 apartment·71 dla·72 depopulation) 대본·자막·썸네일"
-   },
-   {
-    "hash": "1ccb6829a",
-    "date": "2026-12-29T12:31:46+09:00",
-    "msg": "숏폼 전략 v5: 영상미 두 스타일(12개 모두·틸트 시프트) 시험 4편 1/4~1/7, 1/9 판정"
    }
   ],
-  "commitCount": 530
+  "commitCount": 531
  },
  "eleven": {
   "used": 3106,
