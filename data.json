@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 20:01",
+ "generated": "2027-01-01 21:01",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1561,7 +1561,7 @@
    "id": "B9lHNLCnyh8",
    "title": "비행기에서 내릴 때, 다 같이 일어나면 더 늦을까? ✈️ 탑승 편 2탄 #shorts",
    "published": "2026-12-31T10:00:38+00:00",
-   "views": 1381,
+   "views": 1376,
    "likes": 3
   },
   {
@@ -1663,6 +1663,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "4d69c0f50",
+    "date": "2027-01-01T20:08:29+09:00",
+    "msg": "[자동] 인스타 릴스 41(rumor) 고정 댓글 완료"
+   },
+   {
     "hash": "16abdb853",
     "date": "2027-01-01T09:06:11+09:00",
     "msg": "[자동] 유튜브 40(ovation, pKu8b3FnxqY) 고정 댓글 완료"
@@ -1716,14 +1721,9 @@
     "hash": "ce00cbf7c",
     "date": "2026-12-29T13:14:22+09:00",
     "msg": "69 aijobs 끝 문장: 채용 고민하는 팀장 친구에게 보내 주세요"
-   },
-   {
-    "hash": "e7144b847",
-    "date": "2026-12-29T13:03:57+09:00",
-    "msg": "영상미 시험 쇼츠 4편(69 aijobs·70 apartment·71 dla·72 depopulation) 대본·자막·썸네일"
    }
   ],
-  "commitCount": 531
+  "commitCount": 532
  },
  "eleven": {
   "used": 3106,
