@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 08:04",
+ "generated": "2027-01-02 09:04",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -707,8 +707,8 @@
    "thumbs": [],
    "srt": false,
    "langs": [],
-   "youtube": "7mcxnmr3794",
-   "linked": true
+   "youtube": null,
+   "linked": false
   },
   {
    "num": 30,
@@ -945,8 +945,8 @@
    "langs": [
     "en"
    ],
-   "youtube": null,
-   "linked": false
+   "youtube": "Hjn3a9LuskQ",
+   "linked": true
   },
   {
    "num": 42,
@@ -1551,10 +1551,17 @@
  ],
  "youtube": [
   {
+   "id": "Hjn3a9LuskQ",
+   "title": "You Told ONE Friend. How Long Until Everyone Knows? #shorts",
+   "published": "2027-01-02T00:00:16+00:00",
+   "views": 0,
+   "likes": 0
+  },
+  {
    "id": "pKu8b3FnxqY",
    "title": "The Show Was Just OK. So Why Is Everyone Standing? #shorts",
    "published": "2027-01-01T00:00:08+00:00",
-   "views": 138,
+   "views": 139,
    "likes": 2
   },
   {
@@ -1647,13 +1654,6 @@
    "published": "2026-12-22T00:00:24+00:00",
    "views": 1330,
    "likes": 8
-  },
-  {
-   "id": "7mcxnmr3794",
-   "title": "The 37% Rule Has a Trap #shorts",
-   "published": "2026-12-21T00:00:25+00:00",
-   "views": 132,
-   "likes": 1
   }
  ],
  "site": {
