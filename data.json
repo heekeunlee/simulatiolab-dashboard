@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 09:04",
+ "generated": "2027-01-02 10:04",
  "channel": {
   "id": "UCjTsqCOK6Bf1aVPx_mXgPig",
   "handle": "@simulatiolab"
@@ -1554,7 +1554,7 @@
    "id": "Hjn3a9LuskQ",
    "title": "You Told ONE Friend. How Long Until Everyone Knows? #shorts",
    "published": "2027-01-02T00:00:16+00:00",
-   "views": 0,
+   "views": 31,
    "likes": 0
   },
   {
@@ -1663,6 +1663,11 @@
   "languages": 11,
   "commits": [
    {
+    "hash": "4c9d58277",
+    "date": "2027-01-02T09:06:15+09:00",
+    "msg": "[자동] 유튜브 41(rumor, Hjn3a9LuskQ) 고정 댓글 완료"
+   },
+   {
     "hash": "4d69c0f50",
     "date": "2027-01-01T20:08:29+09:00",
     "msg": "[자동] 인스타 릴스 41(rumor) 고정 댓글 완료"
@@ -1716,14 +1721,9 @@
     "hash": "b073c1c74",
     "date": "2026-12-29T13:38:02+09:00",
     "msg": "영상미 시험 4편 예약: 유튜브 한국어 1/4~1/7 19:00 + 릴스 20:00, 원래 릴스 4편 1/24~1/27로 이동, 사이트 영상 연결(ver 2.3.9)"
-   },
-   {
-    "hash": "ce00cbf7c",
-    "date": "2026-12-29T13:14:22+09:00",
-    "msg": "69 aijobs 끝 문장: 채용 고민하는 팀장 친구에게 보내 주세요"
    }
   ],
-  "commitCount": 532
+  "commitCount": 533
  },
  "eleven": {
   "used": 3106,
